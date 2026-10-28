@@ -1,407 +1,786 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Moaz Mohamed — Healthcare IT Specialist</title>
-<meta name="description" content="Moaz Mohamed — Healthcare IT Team Leader specializing in Enterprise Imaging (PACS/RIS/VNA), HL7/DICOM integration, and Oracle DBA operations across national and multi-site hospital deployments in the Middle East & EMEA."/>
-<meta name="keywords" content="Moaz Mohamed, Healthcare IT, PACS, RIS, VNA, DICOM, HL7, AGFA Enterprise Imaging, Rhapsody, Mirth Connect, Oracle DBA, Riyadh, Saudi Arabia"/>
+<title>Moaz Mohamed — Healthcare IT, Enterprise Imaging</title>
+<meta name="description" content="Moaz Mohamed — Team Leader, Implementation & Support at AGFA HealthCare. Enterprise Imaging (PACS/RIS/VNA), HL7/DICOM integration and Oracle operations across the Middle East & EMEA."/>
 <meta name="robots" content="index,follow"/>
 <link rel="canonical" href="https://moaz-portfolio-5i6.pages.dev/"/>
-<meta name="theme-color" content="#040b18"/>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 28'%3E%3Cpath d='M3 25 L11 4 L18 19 L24 9 L30 19 L37 4 L45 25' fill='none' stroke='%233ec6ff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"/>
 <meta property="og:type" content="profile"/>
-<meta property="og:title" content="Moaz Mohamed — Healthcare IT Team Leader | Enterprise Imaging & Integration"/>
-<meta property="og:description" content="13+ years leading Enterprise Imaging (PACS/RIS/VNA), HL7/DICOM integration, and Oracle DBA operations across national and multi-site hospital deployments in the Middle East & EMEA."/>
+<meta property="og:title" content="Moaz Mohamed — Healthcare IT Team Leader"/>
+<meta property="og:description" content="13+ years keeping hospital imaging running: PACS, RIS, VNA, HL7, DICOM and Oracle across the Middle East & EMEA."/>
 <meta property="og:url" content="https://moaz-portfolio-5i6.pages.dev/"/>
 <meta property="og:image" content="https://moaz-portfolio-5i6.pages.dev/assets/moaz-profile.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
+<meta name="theme-color" content="#f3eee5"/>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Moaz Mohamed","jobTitle":"Team Leader – Implementation & Support Engineer","worksFor":{"@type":"Organization","name":"AGFA HealthCare"},"address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"url":"https://moaz-portfolio-5i6.pages.dev/","sameAs":["https://www.linkedin.com/in/moazzmo","https://github.com/moazzzmo"],"knowsAbout":["PACS","RIS","VNA","DICOM","HL7","Enterprise Imaging","Oracle DBA","Rhapsody","Mirth Connect"]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 28'%3E%3Cpath d='M3 25 L11 4 L18 19 L24 9 L30 19 L37 4 L45 25' fill='none' stroke='%23e8512f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#040b18;--card:#0a1428;--border:#1a2d4d;--txt:#eaf2ff;--mut:#8aa0bf;--cyan:#3ec6ff;--blue:#2f9bff}
+:root{
+  --bg:#f3eee5; --surface:#fbf8f2; --surface2:#ece5d8; --ink:#1a1713; --mute:#6f675b; --line:#d9d1c3;
+  --accent:#e8512f; --accent-ink:#fff; --green:#2f6f62; --mark:#f6d365; --shadow:0 18px 40px -18px rgba(40,28,10,.28);
+  --r:28px; --r-sm:18px; --ease:cubic-bezier(.22,1,.36,1);
+}
+[data-theme="dark"]{
+  --bg:#14120f; --surface:#1d1a16; --surface2:#26221c; --ink:#f0ebe1; --mute:#9a9183; --line:#332e27;
+  --accent:#ff6a45; --accent-ink:#1a0c07; --green:#7cc4b2; --mark:#8a6d1c; --shadow:0 18px 40px -18px rgba(0,0,0,.7);
+}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt);min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .4s,color .4s}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+[data-theme="dark"] body:before{mix-blend-mode:screen;opacity:.035}
 a{color:inherit;text-decoration:none}
-section{scroll-margin-top:80px}
-button{font-family:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{max-width:100%;display:block}
+section{scroll-margin-top:96px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.serif{font-family:'Fraunces',Georgia,serif}
+.mono{font-family:'JetBrains Mono',monospace}
+.hand{font-family:'Caveat',cursive}
+::selection{background:var(--accent);color:var(--accent-ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:10px}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:150;border-radius:0 3px 3px 0}
+
 /* NAV */
-.topnav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;background:rgba(4,11,24,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;white-space:nowrap}
-.mm-logo{font-weight:900;font-size:28px;letter-spacing:-2px;background:linear-gradient(180deg,#5cc8ff,#1a7bff);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
-.nav{display:flex;gap:26px;font-size:14px;color:#c6d4e8}
-.nav a{opacity:.8;padding-bottom:6px;border-bottom:2px solid transparent;transition:.2s}
-.nav a:hover{opacity:1;color:#fff}
-.nav a.active{opacity:1;color:#fff;border-bottom-color:var(--blue)}
-.btn-connect{border:1px solid #2f6cb3;border-radius:999px;padding:8px 18px;font-size:13px;font-weight:600;background:rgba(47,155,255,.1);transition:.2s;white-space:nowrap}
-.btn-connect:hover{background:rgba(47,155,255,.25);border-color:var(--cyan)}
-.hamburger{display:none;background:none;border:1px solid #2b4a73;color:#fff;border-radius:8px;font-size:18px;padding:6px 12px;cursor:pointer}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:100;display:flex;align-items:center;gap:6px;padding:6px;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;box-shadow:var(--shadow);max-width:calc(100vw - 20px)}
+.nav .logo{display:flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;font-weight:700;font-size:14px;white-space:nowrap}
+.nav .logo svg{width:26px;height:16px}
+.nav .links{display:flex;gap:2px}
+.nav .links a{white-space:nowrap;padding:8px 11px;font-size:13px;border-radius:999px;color:var(--mute);transition:.25s var(--ease)}
+.nav .links a:hover{color:var(--ink);background:var(--surface2)}
+.nav .links a.on{background:var(--ink);color:var(--bg)}
+.icon-btn{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;transition:.25s var(--ease);font-size:15px}
+.icon-btn:hover{background:var(--surface2)}
+.kbd{font-family:'JetBrains Mono',monospace;font-size:11px;border:1px solid var(--line);border-radius:8px;padding:3px 7px;color:var(--mute)}
+.cmd-btn{display:flex;align-items:center;gap:8px;padding:6px 8px 6px 12px;border-radius:999px;font-size:12.5px;color:var(--mute);transition:.25s}
+.cmd-btn:hover{background:var(--surface2);color:var(--ink)}
+
 /* HERO */
-.hero-wrap{position:relative;overflow:hidden;border-bottom:1px solid var(--border);background:radial-gradient(1000px 500px at 70% 0%,rgba(47,155,255,.25),transparent),linear-gradient(180deg,#071226,#040b18)}
-.hero-bg{position:absolute;inset:0;opacity:.4;background:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;-webkit-mask-image:linear-gradient(to left,black 30%,transparent 78%);mask-image:linear-gradient(to left,black 30%,transparent 78%)}
-.hero{position:relative;display:grid;grid-template-columns:250px minmax(0,1fr) 280px;gap:28px;padding:28px;max-width:1440px;margin:0 auto;align-items:start}
-.photo{width:250px;height:290px;border-radius:20px;overflow:hidden;border:1px solid #2a5a9a;box-shadow:0 0 0 1px rgba(62,198,255,.3),0 10px 40px rgba(0,0,0,.6);background:#0e1b33}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
-.photo-fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:72px;font-weight:900;color:#5cc8ff;background:linear-gradient(135deg,#102341,#071226)}
-.kicker{letter-spacing:5px;font-size:11px;color:#9db4d2;margin:14px 0 8px}
-h1{font-size:clamp(38px,4.5vw,62px);line-height:1;font-weight:900;letter-spacing:-1px}
-h1 span{color:var(--cyan)}
-.sub{font-size:clamp(18px,2vw,26px);font-weight:300;color:#d6e2f3;margin:8px 0 14px}
-.desc{color:#b9c9e1;max-width:620px;line-height:1.65;font-size:14.5px}
-.meta3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;margin:22px 0 18px;max-width:720px}
-.meta3>div{padding:0 18px;border-left:1px solid #223b5e;font-size:13px;min-width:0}
-.meta3>div:first-child{border:0;padding-left:0}
-.meta3 b{display:block;font-size:13.5px}
-.meta3 small{color:var(--mut);font-size:11.5px}
-.meta-ico{font-size:18px;margin-bottom:6px}
-.cta-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.btn-primary{background:linear-gradient(180deg,#3fb6ff,#1a8bff);border:0;color:#fff;font-weight:700;padding:12px 26px;border-radius:12px;font-size:14px;box-shadow:0 6px 24px rgba(47,155,255,.4);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:8px}
-.btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(47,155,255,.55)}
-.btn-ghost{border:1px solid #33507c;background:rgba(255,255,255,.03);color:#fff;padding:12px 26px;border-radius:12px;font-size:14px;font-weight:600;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:8px}
-.btn-ghost:hover{border-color:var(--cyan);background:rgba(62,198,255,.1)}
-.open-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid #2b4a73;border-radius:999px;padding:7px 16px;font-size:12.5px;margin-top:18px;background:rgba(255,255,255,.03)}
-.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px #22c55e;animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.5}}
-.right-tag{text-align:center;padding-top:40px}
-.right-tag h3{letter-spacing:3px;font-size:15px;font-weight:500}
-.right-tag h3 b{color:var(--cyan);font-weight:500}
-.right-tag h2{font-size:17px;letter-spacing:1px;margin:2px 0 12px}
-.bar{width:56px;height:4px;background:#00e5cc;margin:0 auto;border-radius:99px}
-.foot-tags{margin-top:110px;font-size:10.5px;letter-spacing:3px;color:#c2d2e8;line-height:2}
-/* STATS */
-.stats{max-width:1440px;margin:18px auto 0;padding:0 28px}
-.stats-inner{display:grid;grid-template-columns:1.1fr 1.2fr 1.2fr 1.2fr;background:linear-gradient(180deg,#0c1830,#081226);border:1px solid var(--border);border-radius:14px;padding:18px 10px}
-.stat{display:flex;gap:14px;align-items:center;padding:0 24px;border-left:1px solid #1e3555;min-width:0}
-.stat:first-child{border:0}
-.stat .n{font-size:28px;font-weight:800;color:var(--cyan)}
-.stat b{font-size:15px}.stat small{color:var(--mut);font-size:12px}
-/* GRID */
-.grid3{max-width:1440px;margin:16px auto;padding:0 28px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;align-items:start}
-.card{background:linear-gradient(180deg,#0c1830,#081226);border:1px solid var(--border);border-radius:14px;padding:18px;min-width:0}
-.card h3{font-size:18px}.card .sub2{color:var(--mut);font-size:12.5px;margin:2px 0 14px}
-.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:4px}
-.link{font-size:12px;color:#6fb7ff;background:none;border:0;cursor:pointer;white-space:nowrap}
-.link:hover{text-decoration:underline}
-/* SKILLS */
-.skill-search{width:100%;margin:6px 0 12px;padding:9px 12px;border-radius:9px;border:1px solid #254061;background:#081226;color:#fff;font-size:13px;outline:none}
-.skill-search:focus{border-color:var(--cyan)}
-.pills{display:flex;flex-wrap:wrap;gap:8px}
-.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid #254061;background:rgba(255,255,255,.03);border-radius:999px;padding:6px 12px 6px 6px;font-size:12.5px;cursor:default;transition:.15s}
-.pill:hover{border-color:var(--cyan);background:rgba(62,198,255,.1)}
-.pill i{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;color:#fff;font-weight:800;flex-shrink:0}
-.pill.hidden-extra{display:none}
-.pills.expanded .pill.hidden-extra{display:inline-flex}
+.hero{padding:140px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:13px;color:var(--mute)}
+.status i{width:9px;height:9px;border-radius:50%;background:#2fb36a;box-shadow:0 0 0 0 rgba(47,179,106,.5);animation:ping 2.2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(47,179,106,0)}100%{box-shadow:0 0 0 0 rgba(47,179,106,0)}}
+.hero h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(40px,6.2vw,80px);line-height:1.02;letter-spacing:-.025em;margin:22px 0 22px}
+.hero h1 em{font-style:italic;font-weight:400;position:relative;white-space:nowrap}
+.hero h1 em:after{content:"";position:absolute;left:-2%;right:-2%;bottom:.06em;height:.3em;background:var(--mark);z-index:-1;border-radius:6px;transform:scaleX(0);transform-origin:left;animation:mark 1s .6s var(--ease) forwards}
+@keyframes mark{to{transform:scaleX(1)}}
+.hero h1{position:relative;z-index:0}
+.lead{font-size:18px;color:var(--mute);max-width:560px}
+.lead b{color:var(--ink);font-weight:600}
+.typed-line{margin-top:22px;font-size:15px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap}
+.typed-line span.t{color:var(--ink);border-bottom:2px dashed var(--accent);min-height:1.5em}
+.caret{display:inline-block;width:2px;height:1em;background:var(--accent);margin-left:2px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:14.5px;transition:transform .3s var(--ease),box-shadow .3s,background .3s;border:1px solid var(--line)}
+.btn:hover{transform:translateY(-3px)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);box-shadow:0 12px 26px -10px var(--accent)}
+.btn.ghost{background:var(--surface)}
+.btn .arr{transition:transform .3s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+.portrait-wrap{position:relative;justify-self:center;width:min(100%,380px)}
+.portrait{aspect-ratio:4/5;border-radius:44% 56% 48% 52% / 38% 42% 58% 62%;overflow:hidden;background:var(--surface2);border:1px solid var(--line);box-shadow:var(--shadow);transition:border-radius 1.2s var(--ease),transform .4s var(--ease);transform-style:preserve-3d;display:grid;place-items:center}
+.portrait:hover{border-radius:36% 64% 42% 58% / 48% 38% 62% 52%}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.portrait .pfb{font-family:'Fraunces',serif;font-size:96px;color:var(--accent)}
+.sticker{position:absolute;padding:10px 16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);font-size:13px;font-weight:600;white-space:nowrap}
+.sticker.a{left:-30px;bottom:44px;transform:rotate(-5deg)}
+.sticker.b{right:-18px;top:30px;transform:rotate(4deg);background:var(--mark);border-color:transparent;color:#2a2108}
+.note{position:absolute;right:-8px;bottom:-34px;font-size:22px;color:var(--accent);transform:rotate(-4deg);text-align:right;line-height:1}
+
+/* MARQUEE */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--surface)}
+.track{display:flex;gap:44px;width:max-content;animation:slide 40s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{font-family:'Fraunces',serif;font-size:26px;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.track span:after{content:"✺";color:var(--accent);font-size:18px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* SECTION HEADS */
+.sec{padding:96px 0 10px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--accent);border-radius:2px}
+.h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(32px,4.4vw,54px);line-height:1.06;letter-spacing:-.02em;margin:14px 0 14px;max-width:780px}
+.h2 em{font-style:italic;font-weight:400;color:var(--accent)}
+.sub{color:var(--mute);font-size:17px;max-width:640px}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;margin-top:40px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--shadow)}
+.about p{margin-bottom:14px;color:var(--mute);font-size:16.5px}
+.about p b{color:var(--ink)}
+.facts{display:grid;gap:0}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.facts div:last-child{border:0}
+.facts span{color:var(--mute)}
+.facts b{text-align:right}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:22px;transition:.4s var(--ease)}
+.stat:hover{transform:translateY(-5px) rotate(-.6deg);border-color:var(--accent)}
+.stat .n{font-family:'Fraunces',serif;font-size:46px;font-weight:600;line-height:1;color:var(--accent)}
+.stat p{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* PIPELINE */
+.lab{margin-top:40px;padding:34px}
+.flow{display:flex;align-items:stretch;gap:0;margin:8px 0 26px}
+.node{flex:1;min-width:0;text-align:center;padding:18px 8px;border-radius:var(--r-sm);border:1.5px solid var(--line);background:var(--bg);transition:.4s var(--ease);position:relative}
+.node:hover,.node.sel{border-color:var(--accent);transform:translateY(-4px)}
+.node.lit{background:var(--green);color:#fff;border-color:var(--green)}
+.node.down{background:#c9372c;color:#fff;border-color:#c9372c;animation:shake .5s}
+.node .ic{font-size:26px;display:block;margin-bottom:6px}
+.node b{font-size:13.5px;display:block}
+.node small{font-size:11px;opacity:.7;display:block}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.link{flex:0 0 34px;align-self:center;height:4px;background:var(--line);border-radius:4px;position:relative;overflow:hidden}
+.link i{position:absolute;inset:0;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .55s linear}
+.link.lit i{transform:scaleX(1)}
+.lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:var(--r-sm);padding:22px;min-height:150px}
+.panel h4{font-family:'Fraunces',serif;font-size:20px;margin-bottom:6px}
+.panel p{font-size:14.5px;color:var(--mute)}
+.panel .tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--surface2);margin-bottom:10px;color:var(--mute)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:6px}
+select{font:inherit;font-size:13.5px;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.btn.sm{padding:11px 20px;font-size:13.5px}
+.log{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--mute);margin-top:16px;min-height:20px}
+
+/* HL7 */
+.hl7{font-family:'JetBrains Mono',monospace;font-size:13px;background:#14120f;color:#e9e3d6;border-radius:var(--r-sm);padding:22px;overflow-x:auto;line-height:2}
+.seg{white-space:nowrap}
+.seg .s{color:#ff8a6b;font-weight:600;margin-right:2px}
+.f{cursor:pointer;padding:2px 3px;border-radius:6px;transition:.2s}
+.f:hover,.f.sel{background:#e8512f;color:#fff}
+.sep{color:#6d655a}
+.f.empty{min-width:8px;display:inline-block}
+.f.empty:hover{min-width:12px}
+.ack-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-size:13px;background:var(--bg);transition:.25s var(--ease)}
+.chip:hover{border-color:var(--accent)}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
 /* TIMELINE */
-.tl{position:relative;padding-left:52px}
-.tl:before{content:'';position:absolute;left:19px;top:6px;bottom:6px;width:1px;background:#1e3555}
-.tl-item{position:relative;margin-bottom:20px}
-.tl-item:last-child{margin-bottom:4px}
-.tl-item:before{content:'';position:absolute;left:-37px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(62,198,255,.15)}
-.comp-logo{position:absolute;left:-52px;top:0;width:38px;height:38px;border-radius:9px;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:10px;color:#111;overflow:hidden;text-align:center;line-height:1.1}
-.comp-logo img{width:100%;height:100%;object-fit:contain;display:block}
-.tl-item b{font-size:13.5px;display:block}
-.tl-item .co{color:var(--cyan);font-size:12px}
-.tl-item small{color:var(--mut);font-size:11.5px}
-.tl-item p{color:#a9bdd6;font-size:12px;margin-top:6px;line-height:1.55}
+.tl{margin-top:42px;position:relative;padding-left:40px}
+.tl:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line);border-radius:2px}
+.tl-fill{position:absolute;left:11px;top:8px;width:2px;background:var(--accent);height:0;border-radius:2px}
+.job{position:relative;margin-bottom:16px}
+.job:before{content:"";position:absolute;left:-36px;top:30px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--accent);transition:.3s}
+.job.open:before{background:var(--accent);transform:scale(1.25)}
+.job-head{width:100%;text-align:left;display:flex;justify-content:space-between;gap:18px;align-items:center;padding:22px 26px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);transition:.35s var(--ease)}
+.job-head:hover{border-color:var(--accent);transform:translateX(4px)}
+.job-head h3{font-family:'Fraunces',serif;font-size:22px;font-weight:600;line-height:1.2}
+.job-head p{font-size:13.5px;color:var(--mute);margin-top:4px}
+.job-head .when{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--mute);white-space:nowrap;display:flex;align-items:center;gap:12px}
+.plus{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.35s var(--ease);flex-shrink:0}
+.job.open .plus{transform:rotate(45deg);background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.job-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.job.open .job-body{grid-template-rows:1fr}
+.job-body>div{overflow:hidden}
+.job-body ul{padding:18px 28px 8px 46px;color:var(--mute);font-size:15px}
+.job-body li{margin-bottom:8px}
+
 /* PROJECTS */
-.proj{display:grid;grid-template-columns:1fr;gap:10px}
-.pbox{border:1px solid #223c60;border-radius:12px;padding:12px;background:#0b162c;transition:.2s}
-.pbox:hover{border-color:#3c779d;transform:translateY(-1px)}
-.pbox .ph{display:flex;gap:8px;align-items:center;margin-bottom:8px}
-.pbox .ph b{font-size:12px;display:block}
-.pbox .ph small{display:block;color:var(--mut);font-size:10px;font-weight:400}
-.plogo{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;flex-shrink:0;overflow:hidden;background:#fff;font-size:14px}
-.plogo img{width:100%;height:100%;object-fit:contain;display:block}
-.pbox p{font-size:11.5px;color:#a9bdd6;line-height:1.55}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.tags span{font-size:10px;padding:3px 8px;border-radius:99px;background:rgba(62,198,255,.12);border:1px solid rgba(62,198,255,.2);color:#9ad9ff}
-.tags span.y{background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.3);color:#ffd28a}
-/* CONNECT */
-.connect{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.citem{display:flex;gap:10px;align-items:center;font-size:12px;border:1px solid transparent;border-radius:10px;padding:8px;transition:.15s;min-width:0}
-.citem:hover{border-color:#2b4a73;background:rgba(255,255,255,.03)}
-.citem small{display:block;color:var(--mut);font-size:11px;word-break:break-all}
-.cico{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;flex-shrink:0;font-size:14px}
-.copy-btn{margin-left:auto;background:none;border:1px solid #2b4a73;color:var(--mut);border-radius:6px;font-size:11px;padding:4px 8px;cursor:pointer;flex-shrink:0}
-.copy-btn:hover{color:#fff;border-color:var(--cyan)}
-.script{font-family:'Caveat',cursive;font-size:20px;color:#cfe3ff;text-align:right;line-height:1.1;white-space:nowrap}
-/* CONTACT FORM */
-.contact-form{margin-top:14px;border-top:1px solid #223b5e;padding-top:14px}
-.contact-form h4{font-size:13px;margin-bottom:10px}
-.contact-form input,.contact-form textarea{width:100%;padding:10px 12px;border-radius:9px;border:1px solid #254061;background:#081226;color:#fff;font-size:13px;outline:none;margin-bottom:8px;font-family:inherit;resize:vertical}
-.contact-form input:focus,.contact-form textarea:focus{border-color:var(--cyan)}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-/* SECTIONS */
-.wide{max-width:1440px;margin:16px auto 0;padding:0 28px}
-.wide-card{background:linear-gradient(180deg,#0c1830,#081226);border:1px solid var(--border);border-radius:14px;padding:22px}
-.wide-card h2{font-size:22px;margin-bottom:4px}
-.wide-card .sub2{color:var(--mut);font-size:13px;margin-bottom:16px}
-.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.cert{border:1px solid #223c60;border-radius:10px;padding:12px;background:#0b162c;font-size:12px}
-.cert b{display:block;font-size:12.5px;margin-bottom:4px}
-.cert small{color:var(--mut)}
-.edu{margin-top:10px;font-size:13px;color:#b9c9e1;border-left:3px solid var(--cyan);padding-left:12px}
-/* FOOTER */
-footer{max-width:1440px;margin:16px auto 0;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mut);font-size:12px;border-top:1px solid var(--border);flex-wrap:wrap}
-/* MODAL */
-.modal-ov{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:100;padding:18px}
-.modal-ov.open{display:flex}
-.modal{background:#0c1830;border:1px solid #2b4a73;border-radius:16px;max-width:640px;width:100%;max-height:82vh;overflow:auto;padding:24px}
-.modal h3{font-size:18px;margin-bottom:4px}
-.modal .msub{color:var(--mut);font-size:12.5px;margin-bottom:16px}
-.modal-close{float:right;background:none;border:1px solid #2b4a73;color:#fff;border-radius:8px;padding:6px 12px;cursor:pointer}
-.modal-close:hover{border-color:var(--cyan)}
-.mlist{display:grid;gap:10px;font-size:13px;color:#c6d4e8}
-.mlist div{border:1px solid #223c60;border-radius:10px;padding:10px 12px;background:#0b162c}
-/* TOAST + TOP */
-#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:#0e2a45;border:1px solid var(--cyan);color:#fff;padding:10px 20px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:200}
-#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-#toTop{position:fixed;right:20px;bottom:20px;width:42px;height:42px;border-radius:50%;border:1px solid #2b4a73;background:#0c1830;color:#fff;font-size:18px;cursor:pointer;display:none;z-index:90}
-#toTop.show{display:block}
-/* REVEAL */
-.reveal{opacity:0;transform:translateY(14px);transition:.5s}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 20px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;text-align:left;display:flex;flex-direction:column;gap:12px;transition:.4s var(--ease);position:relative;overflow:hidden}
+.proj:hover{transform:translateY(-6px) rotate(-.5deg);border-color:var(--accent);box-shadow:var(--shadow)}
+.proj .top{display:flex;justify-content:space-between;align-items:center}
+.proj .em{font-size:26px}
+.proj .yr{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--mute)}
+.proj h3{font-family:'Fraunces',serif;font-size:21px;line-height:1.2;font-weight:600}
+.proj p{font-size:14px;color:var(--mute);flex:1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:11.5px;padding:4px 11px;border-radius:999px;background:var(--surface2);color:var(--mute)}
+.proj .more{font-size:13px;font-weight:600;color:var(--accent);display:flex;gap:6px;align-items:center}
+.proj.hide{display:none}
+dialog{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--ink);max-width:620px;width:calc(100% - 32px);padding:34px;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);margin:auto}
+dialog::backdrop{background:rgba(20,16,10,.55);backdrop-filter:blur(5px)}
+dialog[open]{animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.97)}}
+dialog h3{font-family:'Fraunces',serif;font-size:28px;line-height:1.15;margin:6px 0 14px}
+dialog h5{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:18px 0 6px}
+dialog p,dialog li{color:var(--mute);font-size:15px}
+dialog ul{padding-left:20px}
+.close{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.close:hover{background:var(--surface2)}
+
+/* SKILLS */
+.skills-top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:34px}
+.search{flex:1;min-width:220px;padding:13px 20px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font:inherit;font-size:14px;color:var(--ink);outline:none}
+.search:focus{border-color:var(--accent)}
+.skill-body{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.skill-chips{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.skill-chips span{padding:10px 18px;background:var(--surface);border:1px solid var(--line);border-radius:999px;font-size:14px;transition:.3s var(--ease);cursor:default}
+.skill-chips span:hover{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);transform:translateY(-3px) rotate(-2deg)}
+
+/* DESK */
+.q{font-family:'Fraunces',serif;font-size:24px;line-height:1.25;margin-bottom:16px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;padding:16px 20px;border-radius:var(--r-sm);border:1.5px solid var(--line);background:var(--bg);font-size:14.5px;transition:.3s var(--ease)}
+.opt:hover:not(:disabled){border-color:var(--accent);transform:translateX(5px)}
+.opt.good{background:var(--green);border-color:var(--green);color:#fff}
+.opt.bad{background:#c9372c;border-color:#c9372c;color:#fff}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;font-size:14.5px;color:var(--mute);min-height:48px}
+.desk-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--mute)}
+
+/* TERMINAL */
+.term{background:#14120f;color:#e9e3d6;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);margin-top:36px;border:1px solid #2c2822}
+.term-bar{display:flex;gap:8px;align-items:center;padding:14px 20px;border-bottom:1px solid #2c2822}
+.term-bar i{width:12px;height:12px;border-radius:50%}
+.term-bar span{margin-left:10px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#8a8275}
+.term-out{height:300px;overflow:auto;padding:20px 24px;font-family:'JetBrains Mono',monospace;font-size:13.5px;line-height:1.7}
+.term-out div{white-space:pre-wrap;word-break:break-word}
+.term-out .c{color:#ff8a6b}.term-out .g{color:#7cc4b2}.term-out .m{color:#8a8275}
+.term-in{display:flex;gap:10px;padding:14px 24px;border-top:1px solid #2c2822;font-family:'JetBrains Mono',monospace;font-size:13.5px}
+.term-in span{color:#7cc4b2}
+.term-in input{flex:1;background:none;border:0;outline:none;color:#e9e3d6;font:inherit}
+
+/* EDU */
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.edu .card{padding:24px;box-shadow:none}
+.edu h4{font-family:'Fraunces',serif;font-size:18px;margin-bottom:6px;line-height:1.25}
+.edu p{font-size:13.5px;color:var(--mute)}
+.degree{margin-top:16px;display:flex;gap:18px;align-items:center;background:var(--ink);color:var(--bg);border-radius:var(--r);padding:26px 30px}
+.degree .big{font-size:40px}
+.degree b{font-family:'Fraunces',serif;font-size:21px;display:block}
+.degree small{opacity:.7;font-size:13.5px}
+
+/* CONTACT */
+.contact{margin:100px 0 40px;background:var(--accent);color:var(--accent-ink);border-radius:44px;padding:70px 50px;position:relative;overflow:hidden}
+.contact h2{font-family:'Fraunces',serif;font-size:clamp(38px,6vw,78px);line-height:1;letter-spacing:-.025em;font-weight:600;max-width:800px}
+.contact h2 em{font-weight:400}
+.contact p{margin:20px 0 32px;font-size:18px;max-width:520px;opacity:.9}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.c-links{display:grid;gap:10px}
+.c-link{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:20px;background:rgba(255,255,255,.16);transition:.3s var(--ease);font-size:14.5px}
+.c-link:hover{background:rgba(255,255,255,.28);transform:translateX(5px)}
+.c-link small{display:block;opacity:.75;font-size:12px}
+.c-link .cp{margin-left:auto;font-size:12px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.2)}
+.form{display:grid;gap:10px}
+.form input,.form textarea{width:100%;padding:15px 18px;border-radius:18px;border:0;background:rgba(255,255,255,.95);color:#1a1713;font:inherit;font-size:14.5px;outline:none;resize:vertical}
+.form button{padding:15px;border-radius:999px;background:#1a1713;color:#fff;font-weight:600;transition:.3s var(--ease)}
+.form button:hover{transform:translateY(-3px)}
+footer{padding:30px 0 50px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:13px}
+footer .hand{font-size:21px;color:var(--ink)}
+
+/* PALETTE */
+#palette{position:fixed;inset:0;background:rgba(20,16,10,.5);backdrop-filter:blur(5px);z-index:300;display:none;align-items:flex-start;justify-content:center;padding-top:14vh}
+#palette.open{display:flex}
+.pal{width:min(560px,calc(100% - 28px));background:var(--surface);border:1px solid var(--line);border-radius:26px;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);overflow:hidden;animation:pop .35s var(--ease)}
+.pal input{width:100%;padding:20px 24px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:16px;color:var(--ink);outline:none}
+.pal ul{list-style:none;max-height:340px;overflow:auto;padding:8px}
+.pal li{padding:12px 16px;border-radius:14px;display:flex;justify-content:space-between;cursor:pointer;font-size:14.5px}
+.pal li.on{background:var(--surface2)}
+.pal li small{color:var(--mute);font-family:'JetBrains Mono',monospace;font-size:11px}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:.35s var(--ease);z-index:400}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90}
+#top.show{opacity:1;pointer-events:auto}
+#cursor{position:fixed;left:0;top:0;width:34px;height:34px;border:1.5px solid var(--accent);border-radius:50%;pointer-events:none;z-index:500;transform:translate(-100px,-100px);transition:width .25s var(--ease),height .25s var(--ease),background .25s,margin .25s var(--ease);mix-blend-mode:normal;opacity:0}
+#cursor.big{width:64px;height:64px;margin:-15px 0 0 -15px;background:color-mix(in srgb,var(--accent) 14%,transparent)}
+@media(hover:none){#cursor{display:none}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .reveal.in{opacity:1;transform:none}
-/* ── SMOOTH MODERN POLISH ── */
-.mm-svg{height:30px;width:auto;display:block;filter:drop-shadow(0 0 10px rgba(62,198,255,.45))}
-.card{border-radius:18px;border:1px solid rgba(120,170,220,.15);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 18px 50px rgba(0,0,0,.45)}
-.card:hover{border-color:rgba(62,198,255,.3)}
-.stats-inner{border-radius:18px;border:1px solid rgba(120,170,220,.17);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 18px 50px rgba(0,0,0,.45)}
-.photo{border-radius:24px;box-shadow:0 0 0 1px rgba(62,198,255,.4),0 0 36px rgba(47,155,255,.28),0 18px 50px rgba(0,0,0,.6)}
-.pill{border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.015));box-shadow:inset 0 1px 0 rgba(255,255,255,.07);transition:transform .15s,border-color .15s,background .15s}
-.pill:hover{transform:translateY(-1px);border-color:rgba(62,198,255,.55);background:rgba(62,198,255,.1)}
-.pill i{box-shadow:inset 0 0 0 1px rgba(255,255,255,.25),0 2px 6px rgba(0,0,0,.4)}
-.pbox,.cert{border-radius:14px}
-.pbox{border:1px solid rgba(120,170,220,.14)}
-.comp-logo,.plogo{position:relative;border-radius:11px;box-shadow:0 4px 14px rgba(0,0,0,.45),inset 0 0 0 1px rgba(0,0,0,.06);overflow:hidden}
-.comp-logo img,.plogo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;display:block}
-.logo-agfa{font-size:9px;font-weight:900;letter-spacing:.4px;color:#141414;background:#fff;width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:2px}
-.logo-agfa span{color:#e11d48;font-size:8px}
-.logo-m{font-size:23px;font-weight:900;background:linear-gradient(135deg,#2f9bff 20%,#7c5cff 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.logo-npag{font-size:17px;background:linear-gradient(180deg,#e8f5e9,#c8e6c9);width:100%;height:100%;display:flex;align-items:center;justify-content:center}
-.logo-aramco{font-size:17px;color:#fff;background:radial-gradient(circle at 35% 30%,#34d399,#047857);width:100%;height:100%;display:flex;align-items:center;justify-content:center}
-.logo-ei{font-size:16px;color:#fff;background:linear-gradient(135deg,#38bdf8,#1d4ed8);width:100%;height:100%;display:flex;align-items:center;justify-content:center}
-.btn-primary{border-radius:14px}
-.btn-ghost{border-radius:14px}
-.open-badge{border-radius:14px}
-@media(max-width:1100px){.hero{grid-template-columns:220px minmax(0,1fr)}.right-tag{display:none}.grid3{grid-template-columns:1fr 1fr}.nav{display:none}.nav.mobile-open{display:flex;position:absolute;top:100%;left:0;right:0;background:#071226;flex-direction:column;padding:14px 28px;gap:14px;border-bottom:1px solid var(--border)}.hamburger{display:block}.cert-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.topnav{padding:10px 14px}.brand{font-size:16px}.hero{grid-template-columns:1fr;padding:20px 14px}.photo{width:100%;max-width:420px;height:300px;margin:0 auto}.meta3{grid-template-columns:1fr;gap:12px}.meta3>div{border:0;border-top:1px solid #223b5e;padding:12px 0 0}.meta3>div:first-child{border:0;padding-top:0}.grid3{grid-template-columns:1fr;padding:0 14px}.stats{padding:0 14px}.stats-inner{grid-template-columns:1fr 1fr;gap:14px}.stat{border:0;padding:0}.connect{grid-template-columns:1fr}.cert-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.script{display:none}footer{flex-direction:column;text-align:center}.cta-row .btn-primary,.cta-row .btn-ghost{flex:1;justify-content:center}}
-@media(max-width:480px){.topnav{padding:10px 12px}.mm-logo{font-size:24px}.btn-connect{padding:7px 12px;font-size:12px}.hero{padding:16px 12px}.photo{height:260px}.stats{padding:0 12px}.stats-inner{grid-template-columns:1fr;padding:16px}.grid3{padding:0 12px}.wide{padding:0 12px}.card,.wide-card{padding:14px}.pill{font-size:11.5px;padding:5px 10px 5px 5px}.connect{grid-template-columns:1fr}.proj .pbox p{min-height:0}.modal{padding:16px}#toast{max-width:92vw;text-align:center}}
-@media(min-width:761px) and (max-width:1100px){.proj{grid-template-columns:1fr 1fr}.proj .pbox:last-child{grid-column:1/-1}}
-@media print{.topnav,.cta-row,.contact-form,#toTop,#toast,.modal-ov{display:none!important}body{background:#fff;color:#000}.card,.wide-card,.stats-inner{background:#fff!important;color:#000}}
+
+@media(max-width:960px){
+  .hero,.about,.lab-grid,.skill-body,.c-grid{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .edu{grid-template-columns:1fr}
+  .nav .links{display:none}
+  .portrait-wrap{width:min(100%,320px)}
+  .hero{padding-top:120px}
+}
+@media(max-width:640px){
+  .projects{grid-template-columns:1fr}
+  .flow{flex-direction:column}
+  .link{flex:0 0 22px;width:4px;height:22px}
+  .link i{transform:scaleY(0);transform-origin:top}
+  .link.lit i{transform:scaleY(1)}
+  .job-head{flex-direction:column;align-items:flex-start}
+  .contact{padding:44px 26px;border-radius:32px}
+  .cmd-btn .kbd{display:none}
+  .sticker.a{left:-6px}.sticker.b{right:-6px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media print{.nav,#top,#cursor,#palette,.term{display:none}body:before{display:none}}
 </style>
 </head>
 <body>
+<div id="progress"></div>
+<div id="cursor"></div>
 
-<header class="topnav">
-<div class="brand"><svg class="mm-svg" viewBox="0 0 48 28" fill="none" aria-hidden="true"><defs><linearGradient id="mmg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fd3ff"/><stop offset="1" stop-color="#1a7bff"/></linearGradient></defs><path d="M3 25 L11 4 L18 19 L24 9 L30 19 L37 4 L45 25" stroke="url(#mmg)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Moaz Mohamed</div>
-<nav class="nav" id="mainNav">
-<a class="active" href="#home">Home</a><a href="#about">About</a><a href="#exp">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#contact">Contact</a>
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="#home"><svg viewBox="0 0 48 28" fill="none"><path d="M3 25 L11 4 L18 19 L24 9 L30 19 L37 4 L45 25" stroke="#e8512f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>Moaz</a>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#lab">Imaging lab</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#desk">Incident desk</a><a href="#contact">Contact</a>
+  </div>
+  <button class="cmd-btn" id="openPal" aria-label="Open command menu">Jump to… <span class="kbd">Ctrl K</span></button>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
 </nav>
-<div style="display:flex;gap:10px;align-items:center">
-<a class="btn-connect" href="#contact">✈ Let's Connect</a>
-<button class="hamburger" id="burger" aria-label="Menu">☰</button>
-</div>
-</header>
 
-<div class="hero-wrap" id="home"><div class="hero-bg" aria-hidden="true"></div>
-<div class="hero">
-<div class="reveal in">
-<div class="photo"><img id="profileImg" src="assets/moaz-profile.png" alt="Moaz Mohamed"/></div>
-<div class="open-badge"><span class="dot"></span> Open to Opportunities</div>
-</div>
-<div id="about" class="reveal in">
-<div class="kicker">HEALTHCARE IT SPECIALIST</div>
-<h1>Moaz <span>Mohamed</span></h1>
-<div class="sub">Team Leader — Implementation &amp; Support | Enterprise Imaging</div>
-<p class="desc">I lead end-to-end delivery of Enterprise Imaging (PACS/RIS/VNA) and HL7/DICOM integration platforms for national health authorities and multi-site hospital networks — from Oracle 19c database architecture and Keycloak/HAProxy clustering to interface engineering in Rhapsody and Mirth Connect. Along the way I build custom Python/PowerShell tooling that keeps large, complex go-lives running smoothly.</p>
-<div class="meta3">
-<div><div class="meta-ico">📍</div><b>Riyadh, Saudi Arabia</b><small>(Originally from Alexandria, Egypt)</small></div>
-<div><div class="meta-ico">💼</div><b>AGFA HealthCare</b><small>Team Leader – Implementation &amp; Support</small></div>
-<div><div class="meta-ico">✉️</div><b>Available for</b><small>new opportunities</small></div>
-</div>
-<div class="cta-row">
-<button class="btn-primary" data-scroll="#contact">✈ &nbsp; Get In Touch &nbsp; →</button>
-<button class="btn-ghost" id="cvBtn">⬇ &nbsp; Download CV</button>
-</div>
-</div>
-<div class="right-tag"><h3>TECHNOLOGY</h3><h3><b>FOR A HEALTHIER</b></h3><h2>TOMORROW</h2><div class="bar"></div><div class="foot-tags">PEOPLE &nbsp;•&nbsp; DATA &nbsp;•&nbsp; INNOVATION<br/>BETTER CARE</div></div>
-</div></div>
+<main>
+<!-- HERO -->
+<section id="home" class="wrap hero">
+  <div>
+    <div class="status"><i></i><span>Open to new opportunities · <span id="clock">Riyadh</span></span></div>
+    <h1>Behind every scan there's a system that has to <em>just work.</em> I make sure it does.</h1>
+    <p class="lead">I'm <b>Moaz</b>, a healthcare IT team leader. For 13+ years I've kept <b>PACS, RIS and VNA</b> platforms, <b>HL7/DICOM</b> integrations and Oracle databases running for hospitals across the Middle East and EMEA, so a radiologist never has to wonder where the image went.</p>
+    <div class="typed-line mono">Right now I'm <span class="t" id="typed"></span><i class="caret"></i></div>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Let's talk <span class="arr">→</span></a>
+      <a class="btn ghost" href="#lab">Play with the imaging lab</a>
+    </div>
+  </div>
+  <div class="portrait-wrap" id="pw">
+    <div class="portrait" id="portrait">
+      <img src="assets/moaz-profile.png" alt="Portrait of Moaz Mohamed" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'pfb',textContent:'M'}))"/>
+    </div>
+    <div class="sticker a">📍 Alexandria → Riyadh</div>
+    <div class="sticker b">AGFA HealthCare</div>
+    <div class="note hand">hi, I'm Moaz ↗</div>
+  </div>
+</section>
 
-<div class="stats reveal"><div class="stats-inner">
-<div class="stat"><span style="font-size:32px">🗄️</span><div><div class="n" data-count="13">13+</div><small>Years of Experience</small></div></div>
-<div class="stat"><span style="font-size:28px">🏥</span><div><b>Healthcare</b><br/><small>PACS • RIS • VNA • HL7 • DICOM</small></div></div>
-<div class="stat"><span style="font-size:28px">🌐</span><div><b>Middle East &amp; EMEA</b><br/><small>Regional Support &amp; Implementation</small></div></div>
-<div class="stat"><span style="font-size:28px">👥</span><div><div class="n" data-count="500">500+</div><small>Hospital &amp; Enterprise Sites</small></div></div>
-</div></div>
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
 
-<div class="grid3">
-<div class="card reveal" id="skills">
-<div class="card-head"><div><h3>Technical Skills</h3><div class="sub2">Tools &amp; Technologies</div></div><button class="link" data-modal="skillsModal">View All →</button></div>
-<input class="skill-search" id="skillSearch" type="search" placeholder="Filter skills… (e.g. DICOM, Linux)"/>
-<div class="pills" id="skillPills">
-<span class="pill"><i style="background:linear-gradient(135deg,#4da3ff,#1a6dff)">◍</i>PACS</span><span class="pill"><i style="background:linear-gradient(135deg,#5cc8ff,#2f9bff)">★</i>RIS</span><span class="pill"><i style="background:linear-gradient(135deg,#34d399,#059669)">◎</i>VNA</span><span class="pill"><i style="background:linear-gradient(135deg,#64748b,#334155)">✛</i>DICOM</span><span class="pill"><i style="background:linear-gradient(135deg,#71717a,#3f3f46)">⇄</i>HL7</span>
-<span class="pill"><i style="background:linear-gradient(135deg,#fb4d6d,#c81e3a)">✦</i>AGFA Enterprise Imaging</span><span class="pill"><i style="background:linear-gradient(135deg,#4ade80,#16a34a)">M</i>Millensys</span><span class="pill"><i style="background:linear-gradient(135deg,#f87171,#b91c1c)">◯</i>Oracle</span>
-<span class="pill"><i style="background:linear-gradient(135deg,#fde047,#eab308);color:#111">▲</i>Linux</span><span class="pill"><i style="background:linear-gradient(135deg,#22d3ee,#0891b2)">▦</i>Windows Server</span><span class="pill"><i style="background:linear-gradient(135deg,#818cf8,#4f46e5)">V</i>VMware</span><span class="pill"><i style="background:linear-gradient(135deg,#38bdf8,#0284c7)">❖</i>Hyper-V</span>
-<span class="pill"><i style="background:linear-gradient(135deg,#4fc3f7,#0288d1)">🐳</i>Docker</span><span class="pill"><i style="background:linear-gradient(135deg,#5aa9ff,#326ce5)">☸</i>Kubernetes</span><span class="pill"><i style="background:linear-gradient(135deg,#4b8bbe 50%,#ffd43b 50%)">🐍</i>Python</span><span class="pill"><i style="background:linear-gradient(135deg,#f7df1e,#eab308);color:#111">JS</i>JavaScript</span>
-<span class="pill"><i style="background:linear-gradient(135deg,#b91c1c,#7f1d1d)">M</i>Mirth Connect</span><span class="pill"><i style="background:linear-gradient(135deg,#60a5fa,#1d4ed8)">R</i>Rhapsody</span><span class="pill"><i style="background:linear-gradient(135deg,#38bdf8,#0369a1)">🐬</i>MySQL</span>
-<span class="pill hidden-extra"><i style="background:#991b1b">DB</i>Oracle Database</span><span class="pill hidden-extra"><i style="background:#7c3aed">◉</i>Looker Analytics</span><span class="pill hidden-extra"><i style="background:#0d9488">⚙</i>Networking</span><span class="pill hidden-extra"><i style="background:#0d9488">◈</i>SQL Optimization</span><span class="pill hidden-extra"><i style="background:#334155">⬡</i>Keycloak / RH-SSO</span><span class="pill hidden-extra"><i style="background:#475569">▤</i>JBoss / WildFly</span>
-<span class="pill hidden-extra"><i style="background:linear-gradient(135deg,#f97316,#c2410c)">HA</i>HAProxy</span><span class="pill hidden-extra"><i style="background:linear-gradient(135deg,#e11d48,#881337)">F5</i>F5 BIG-IP</span><span class="pill hidden-extra"><i style="background:linear-gradient(135deg,#fb923c,#c2410c)">P</i>Proxmox</span><span class="pill hidden-extra"><i style="background:linear-gradient(135deg,#2563eb,#1e3a8a)">PS</i>PowerShell</span><span class="pill hidden-extra"><i style="background:linear-gradient(135deg,#f43f5e,#9f1239)">DG</i>Oracle Data Guard / RMAN</span><span class="pill hidden-extra"><i style="background:linear-gradient(135deg,#0ea5e9,#075985)">🔥</i>Palo Alto Firewalls</span>
-</div>
-<button class="link" id="moreSkills" style="margin-top:10px">+ Show all skills</button>
-</div>
+<!-- ABOUT -->
+<section id="about" class="wrap sec">
+  <div class="eyebrow reveal">01 · About</div>
+  <h2 class="h2 reveal">Technology is only good when <em>people</em> don't have to think about it.</h2>
+  <div class="about">
+    <div class="card reveal">
+      <p>I work where hospital operations, enterprise imaging, infrastructure and customer experience meet. When something breaks, the first thing I ask is <b>what it means for the clinician and the patient</b>. Then I follow the problem through the whole chain: the application, the database, the network, the storage.</p>
+      <p>Whether it's an imaging workflow, an HL7 interface, an Oracle tablespace or a slow viewer, I care about three things: <b>a stable fix, clear communication, and leaving things better documented than I found them.</b></p>
+      <p>These days I lead the Implementation &amp; Support team at AGFA HealthCare, and I still like getting my hands dirty on the hard escalations.</p>
+    </div>
+    <div class="card reveal facts">
+      <div><span>Based in</span><b>Riyadh, Saudi Arabia</b></div>
+      <div><span>Originally from</span><b>Alexandria, Egypt</b></div>
+      <div><span>Role</span><b>Team Leader, Implementation &amp; Support</b></div>
+      <div><span>Company</span><b>AGFA HealthCare</b></div>
+      <div><span>Regions</span><b>Saudi Arabia · Middle East · Europe</b></div>
+      <div><span>Languages</span><b>Arabic · English</b></div>
+    </div>
+  </div>
+  <div class="stats reveal">
+    <div class="stat"><div class="n" data-n="13" data-s="+">0</div><p>years in healthcare IT</p></div>
+    <div class="stat"><div class="n" data-n="35" data-s="+">0</div><p>hospitals in one national PACS programme</p></div>
+    <div class="stat"><div class="n" data-n="500" data-s="+">0</div><p>hospital &amp; enterprise sites supported</p></div>
+    <div class="stat"><div class="n" data-n="6">0</div><p>roles, from broadcast engineering to team lead</p></div>
+  </div>
+</section>
 
-<div class="card reveal" id="exp">
-<div class="card-head"><div><h3>Professional Experience</h3><div class="sub2">My Career Journey</div></div><button class="link" data-modal="expModal">View All →</button></div>
-<div class="tl">
-<div class="tl-item"><div class="comp-logo"><span class="logo-agfa">AGFA<span>◆</span></span><img src="https://logo.clearbit.com/agfahealthcare.com" alt="" loading="lazy" onerror="this.remove()"/></div><b>Team Leader – Implementation &amp; Support Engineer</b><div class="co">AGFA HealthCare</div><small>Jul 2024 – Present &nbsp;|&nbsp; Riyadh, Saudi Arabia</small><p>Leading Enterprise Imaging delivery across a multi-country Middle East &amp; EMEA portfolio — national PACS/VNA rollouts, HL7/DICOM interfacing, Keycloak/HAProxy clustering, and Oracle 19c database operations (RMAN, Data Guard DR) — while mentoring a regional implementation &amp; support team.</p></div>
-<div class="tl-item"><div class="comp-logo"><span class="logo-m">M</span></div><b>L3 Technical Support Team Leader</b><div class="co">Millensys</div><small>Before Jul 2024 &nbsp;|&nbsp; Middle East</small><p>Led a multi-engineer L3 escalation team across PACS/RIS/VNA deployments, resolving complex Oracle, VMware/Proxmox and HL7 integration issues (Rhapsody, Mirth Connect) under SLA for hospital and government clients region-wide.</p></div>
-<div class="tl-item"><div class="comp-logo"><span class="logo-m">M</span></div><b>Senior Application Support Engineer</b><div class="co">Millensys</div><small>Earlier Experience</small><p>Delivered L2/L3 support and go-live troubleshooting for PACS, RIS, VNA and HL7/DICOM integrations across hospital sites in Saudi Arabia, Lebanon, and Egypt.</p></div>
-</div></div>
+<!-- IMAGING LAB -->
+<section id="lab" class="wrap sec">
+  <div class="eyebrow reveal">02 · Imaging lab</div>
+  <h2 class="h2 reveal">Follow a scan from the machine to the <em>radiologist.</em></h2>
+  <p class="sub reveal">Click any stage to see what I look after there. Send a study through, then break one stage and watch what happens.</p>
+  <div class="card lab reveal">
+    <div class="flow" id="flow"></div>
+    <div class="controls">
+      <button class="btn primary sm" id="sendBtn">▶ Send a study</button>
+      <select id="breakSel" aria-label="Break a stage"></select>
+      <button class="btn ghost sm" id="resetBtn">Reset</button>
+    </div>
+    <div class="log" id="flowLog">Ready. Pick a stage or send a study.</div>
+    <div class="lab-grid" style="margin-top:20px">
+      <div class="panel" id="nodePanel"></div>
+      <div class="panel" id="diagPanel"><span class="tag">diagnosis</span><h4>All clear</h4><p>Nothing is broken right now. Use the dropdown to break a stage, then send a study.</p></div>
+    </div>
+  </div>
 
-<div class="reveal"><div class="card" id="projects">
-<div class="card-head"><div><h3>Featured Projects</h3><div class="sub2">Selected Highlights</div></div><button class="link" data-modal="projModal">View All →</button></div>
-<div class="proj">
-<div class="pbox"><div class="ph"><div class="plogo"><span class="logo-npag">🌴</span><img src="https://logo.clearbit.com/moh.gov.sa" alt="" loading="lazy" onerror="this.remove()"/></div><div><b>NPAG - Saudi MOH</b><small>National PACS Deployment</small></div></div><p>National multi-site Agfa EI 8.x rollout across MOH nodes — Keycloak/RH-SSO clustering, HAProxy, firewalld/NFS configuration, and WADO session authentication.</p><div class="tags"><span>PACS</span><span>VNA</span><span>Migration</span></div></div>
-<div class="pbox"><div class="ph"><div class="plogo"><span class="logo-aramco">✦</span></div><div><b>Aramco / JHAH</b><small>HIS &amp; HL7 Integration</small></div></div><p>Integrated AGFA Enterprise Imaging with hospital HIS environments via HL7 ADT/ORM/ORU, resolving ACK-mode mismatches, MLLP connectivity, and message validation in Rhapsody.</p><div class="tags"><span>HL7</span><span>Integration</span><span>Enterprise</span></div></div>
-<div class="pbox"><div class="ph"><div class="plogo"><span class="logo-ei">🗄️</span></div><div><b>Database Reliability &amp; DR</b><small>Oracle 19c Operations</small></div></div><p>Owns RMAN backup troubleshooting, Data Guard DR, FRA/tablespace management, and 11g→19c CDB/PDB upgrades for production Enterprise Imaging databases.</p><div class="tags"><span class="y">Oracle 19c</span><span class="y">Data Guard</span><span class="y">RMAN</span></div></div>
-<div class="pbox"><div class="ph"><div class="plogo" style="background:linear-gradient(135deg,#4b8bbe,#ffd43b)"><span style="font-size:16px">🛠️</span></div><div><b>Internal Automation Suite</b><small>Python &amp; PowerShell Tooling</small></div></div><p>Built desktop tools — PyQt5/WinForms GUIs — for HL7 file search, large-scale CSV migration cleanup, and an Oracle Study/Patient Explorer, cutting manual troubleshooting time across deployments.</p><div class="tags"><span>Python</span><span>PowerShell</span><span>Automation</span></div></div>
-</div></div>
-<div class="card" id="contact" style="margin-top:12px">
-<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><h3>Let's Connect</h3><div class="sub2">Always happy to connect</div></div><div class="script">Let's Build<br/>a Healthier Tomorrow</div></div>
-<div class="connect">
-<a class="citem" href="https://www.linkedin.com/in/moazzmo" target="_blank" rel="noopener"><span class="cico" style="background:#0a66c2">in</span><span><b>LinkedIn</b><small>linkedin.com/in/moazzmo</small></span></a>
-<a class="citem" href="https://github.com/moazzzmo" target="_blank" rel="noopener"><span class="cico" style="background:#e7f0fa;color:#101d2b">◉</span><span><b>GitHub</b><small>github.com/moazzzmo</small></span></a>
-<a class="citem" href="https://wa.me/201004153208" target="_blank" rel="noopener"><span class="cico" style="background:#25d366">✆</span><span><b>WhatsApp</b><small>+20 100 415 3208</small></span><button class="copy-btn" data-copy="+201004153208">Copy</button></a>
-<a class="citem" href="mailto:moazzmohamedd@gmail.com"><span class="cico" style="background:#1a8bff">✉</span><span><b>Email</b><small>moazzmohamedd@gmail.com</small></span><button class="copy-btn" data-copy="moazzmohamedd@gmail.com">Copy</button></a>
-</div>
-<form class="contact-form" id="contactForm">
-<h4>Send a message</h4>
-<div class="form-row"><input id="cfName" type="text" placeholder="Your name" required/><input id="cfEmail" type="email" placeholder="Your email" required/></div>
-<textarea id="cfMsg" rows="3" placeholder="Hi Moaz, I'd like to discuss…" required></textarea>
-<button class="btn-primary" type="submit" style="width:100%;justify-content:center">Send via Email →</button>
-</form>
-</div></div>
-</div>
+  <div class="card lab reveal">
+    <div class="eyebrow" style="margin-bottom:6px">HL7 decoder</div>
+    <h3 class="serif" style="font-size:28px;margin-bottom:6px">Read an HL7 message like a human.</h3>
+    <p class="sub" style="font-size:15px;margin-bottom:18px">This is a made-up report message. Tap any field to see what it means.</p>
+    <div class="hl7" id="hl7"></div>
+    <div class="lab-grid" style="margin-top:18px">
+      <div class="panel" id="fieldPanel"><span class="tag">field</span><h4>Pick a field</h4><p>Tap any highlighted piece of the message above.</p></div>
+      <div class="panel">
+        <span class="tag">what comes back</span>
+        <div class="ack-row" id="ackRow"></div>
+        <p id="ackText" style="margin-top:14px"></p>
+      </div>
+    </div>
+  </div>
+</section>
 
-<div class="wide reveal" id="certs"><div class="wide-card">
-<h2>Certifications &amp; Education</h2><div class="sub2">Foundation behind 10+ years in Healthcare IT</div>
-<div class="cert-grid">
-<div class="cert"><b>🖥️ Linux System Administration I &amp; II</b><small>Cisco Networking Academy</small></div>
-<div class="cert"><b>🔌 CCNA &amp; CCNP</b><small>Networking — TCP/IP, DNS, DHCP, LAN/WAN</small></div>
-<div class="cert"><b>🏥 HL7 / DICOM Integrations</b><small>AGFA HealthCare</small></div>
-<div class="cert"><b>☁️ VMware &amp; Hyper-V Virtualization</b><small>AGFA HealthCare</small></div>
-<div class="cert"><b>⇄ Mirth Connect · Rhapsody 6.x</b><small>Integration engines</small></div>
-<div class="cert"><b>🗄️ Oracle 19c · MySQL · SQL</b><small>Database operations &amp; optimization</small></div>
-</div>
-<div class="edu"><b>B.Sc. Electronics &amp; Communications Engineering</b><br/><small style="color:var(--mut)">Arab Academy for Science, Technology &amp; Maritime Transport (AASTMT) · 2006–2012</small></div>
-</div></div>
+<!-- EXPERIENCE -->
+<section id="experience" class="wrap sec">
+  <div class="eyebrow reveal">03 · Experience</div>
+  <h2 class="h2 reveal">From satellite trucks to national <em>PACS.</em></h2>
+  <p class="sub reveal">Tap a role to open it.</p>
+  <div class="tl" id="tl"><div class="tl-fill" id="tlFill"></div></div>
+</section>
 
-<footer>
-<div style="display:flex;gap:10px;align-items:center"><svg class="mm-svg" viewBox="0 0 48 28" fill="none" aria-hidden="true"><path d="M3 25 L11 4 L18 19 L24 9 L30 19 L37 4 L45 25" stroke="#3fa9ff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b style="color:#fff">Moaz Mohamed</b><br/>Healthcare IT Specialist</span></div>
-<div>Continuous Learning &nbsp;•&nbsp; Better Solutions &nbsp;•&nbsp; Healthier Lives</div>
-<div>© <span id="year">2026</span> Moaz Mohamed. All rights reserved.</div>
+<!-- PROJECTS -->
+<section id="projects" class="wrap sec">
+  <div class="eyebrow reveal">04 · Projects</div>
+  <h2 class="h2 reveal">Work I'm proud of, <em>big and small.</em></h2>
+  <div class="filters reveal" id="filters"></div>
+  <div class="projects" id="projGrid"></div>
+</section>
+<dialog id="dlg"><button class="close" id="dlgClose" aria-label="Close">✕</button><div id="dlgBody"></div></dialog>
+
+<!-- SKILLS -->
+<section id="skills" class="wrap sec">
+  <div class="eyebrow reveal">05 · Toolbox</div>
+  <h2 class="h2 reveal">What I reach for <em>when things get hard.</em></h2>
+  <div class="skills-top reveal">
+    <input class="search" id="skillSearch" type="search" placeholder="Search a tool… try DICOM, Oracle, Docker"/>
+    <div id="skillTabs" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+  </div>
+  <div class="skill-body reveal">
+    <div class="card" id="skillInfo"></div>
+    <div class="skill-chips" id="skillChips"></div>
+  </div>
+</section>
+
+<!-- DESK -->
+<section id="desk" class="wrap sec">
+  <div class="eyebrow reveal">06 · Incident desk</div>
+  <h2 class="h2 reveal">It's 2 a.m. and the phone rings. <em>What do you do?</em></h2>
+  <p class="sub reveal">Three real-world style incidents. Choose your first move, the way I'd approach it.</p>
+  <div class="card lab reveal">
+    <div class="desk-head"><span id="deskStep">Incident 1 of 3</span><span id="deskScore">Score 0</span></div>
+    <div class="q" id="deskQ"></div>
+    <div class="opts" id="deskOpts></div>
+    <div class="fb" id="deskFb"></div>
+    <button class="btn ghost sm" id="deskNext" style="display:none;margin-top:12px">Next incident →</button>
+  </div>
+</section>
+
+<!-- TERMINAL -->
+<section id="terminal" class="wrap sec">
+  <div class="eyebrow reveal">07 · For the curious</div>
+  <h2 class="h2 reveal">Prefer a terminal? <em>Me too.</em></h2>
+  <div class="term reveal">
+    <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>moaz@riyadh: ~</span></div>
+    <div class="term-out" id="termOut"></div>
+    <div class="term-in"><span>$</span><input id="termIn" autocomplete="off" spellcheck="false" placeholder="type help and press Enter"/></div>
+  </div>
+</section>
+
+<!-- EDU -->
+<section id="learning" class="wrap sec">
+  <div class="eyebrow reveal">08 · Learning</div>
+  <h2 class="h2 reveal">Always <em>still learning.</em></h2>
+  <div class="edu reveal">
+    <div class="card"><h4>Linux System Administration I &amp; II</h4><p>Cisco Networking Academy</p></div>
+    <div class="card"><h4>CCNA &amp; CCNP</h4><p>Networking: TCP/IP, DNS, DHCP, LAN/WAN</p></div>
+    <div class="card"><h4>HL7 / DICOM integrations</h4><p>AGFA HealthCare</p></div>
+    <div class="card"><h4>VMware &amp; Hyper-V</h4><p>Virtualization · AGFA HealthCare</p></div>
+    <div class="card"><h4>Mirth Connect · Rhapsody 6.x</h4><p>Integration engines</p></div>
+    <div class="card"><h4>Oracle 19c · MySQL · SQL</h4><p>Database operations &amp; optimization</p></div>
+  </div>
+  <div class="degree reveal"><div class="big">🎓</div><div><b>B.Sc. Electronics &amp; Communications Engineering</b><small>Arab Academy for Science, Technology &amp; Maritime Transport (AASTMT) · 2006–2012</small></div></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="wrap">
+  <div class="contact reveal">
+    <h2>Got a hard imaging problem? <em>Let's talk.</em></h2>
+    <p>Implementation leadership, enterprise healthcare platforms, support management, tricky integrations. I read every message.</p>
+    <div class="c-grid">
+      <div class="c-links">
+        <a class="c-link" href="mailto:moazzmohamedd@gmail.com">✉️ <span>Email<small>moazzmohamedd@gmail.com</small></span><button class="cp" data-copy="moazzmohamedd@gmail.com">Copy</button></a>
+        <a class="c-link" href="https://wa.me/201004153208" target="_blank" rel="noopener">💬 <span>WhatsApp<small>+20 100 415 3208</small></span><button class="cp" data-copy="+201004153208">Copy</button></a>
+        <a class="c-link" href="https://www.linkedin.com/in/moazzmo" target="_blank" rel="noopener">in <span>LinkedIn<small>linkedin.com/in/moazzmo</small></span></a>
+        <a class="c-link" href="https://github.com/moazzzmo" target="_blank" rel="noopener">⌥ <span>GitHub<small>github.com/moazzzmo</small></span></a>
+      </div>
+      <form class="form" id="form">
+        <input id="fName" placeholder="Your name" required/>
+        <input id="fEmail" type="email" placeholder="Your email" required/>
+        <textarea id="fMsg" rows="4" placeholder="Hi Moaz, I'd like to talk about…" required></textarea>
+        <button type="submit">Send message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <div><span class="hand">Technology in service of people.</span><br/>© <span id="year"></span> Moaz Mohamed · Healthcare IT · Enterprise Imaging</div>
+  <div>Tip: press <span class="kbd">Ctrl K</span> to jump anywhere, or type <span class="kbd">help</span> in the terminal.</div>
 </footer>
 
-<div class="modal-ov" id="skillsModal"><div class="modal"><button class="modal-close" data-close>✕ Close</button><h3>All Technical Skills</h3><div class="msub">40+ tools across imaging, infrastructure &amp; integration</div><div class="mlist">
-<div><b>Healthcare &amp; Imaging</b> — PACS, RIS, VNA, DICOM, HL7 ADT/ORM/ORU/ACK, AGFA Enterprise Imaging, Millensys, WADO/REST</div>
-<div><b>Infrastructure</b> — Linux (RHEL/CentOS/Ubuntu), Windows Server 2012–2022, VMware, Hyper-V, Proxmox, Docker, Kubernetes, NetApp, NFS/SMB, HAProxy, F5 BIG-IP, Keycloak/RH-SSO, JBoss/WildFly</div>
-<div><b>Data &amp; Integration</b> — Oracle 19c (RMAN, Data Guard DR, CDB/PDB), MySQL, MS SQL, Mirth Connect, Rhapsody, ETL/DWH, Looker Analytics, Prometheus, Grafana</div>
-<div><b>Automation &amp; Scripting</b> — Python (PyQt5, tkinter, CustomTkinter), PowerShell (WinForms, embedded C#), Bash, custom desktop tooling for migration &amp; DBA workflows</div>
-<div><b>Networking &amp; Security</b> — CCNA/CCNP, TCP/IP, DNS, DHCP, VLAN, Palo Alto Firewalls, VPN</div>
-</div></div></div>
-
-<div class="modal-ov" id="expModal"><div class="modal"><button class="modal-close" data-close>✕ Close</button><h3>Full Career Journey</h3><div class="msub">10+ years across 6 roles</div><div class="mlist">
-<div><b>AGFA HealthCare (2024–Present)</b> — Implementation Specialist / Team Leader, Riyadh. Multi-country EI delivery, PACS/RIS/VNA, DICOM/HL7, team leadership across MEA.</div>
-<div><b>Millensys (2021–2024)</b> — Technical Implementation &amp; Support Lead / L3 Team Leader. Escalations, go-lives, L2/L3 support.</div>
-<div><b>Da3m for IT Solutions (2020–2021)</b> — System Administrator.</div>
-<div><b>Sana Technology (2018–2020)</b> — Application Support Engineer.</div>
-<div><b>Spectrum Diamond Trade, KSA (2015–2018)</b> — Technical Support Engineer.</div>
-<div><b>IHA-UNI &amp; CNC Broadcasting (2013–2015)</b> — SNG Engineer.</div>
-</div></div></div>
-
-<div class="modal-ov" id="projModal"><div class="modal"><button class="modal-close" data-close>✕ Close</button><h3>All Selected Projects</h3><div class="msub">Government • Private • Enterprise</div><div class="mlist">
-<div><b>NPAG – Saudi MOH National PACS</b> — Multi-site national deployment, VNA, migration, Keycloak/HAProxy clustering.</div>
-<div><b>Aramco / JHAH HIS Integration</b> — AGFA EI + HIS, HL7 ADT/ORM/ORU, Rhapsody &amp; Mirth Connect interfacing.</div>
-<div><b>STC VRO National PACS (2025–26)</b> — 35+ hospitals, DICOM Store/MWL, F5, Rhapsody + CareWare/HIS.</div>
-<div><b>Johns Hopkins Aramco Healthcare STC Upgrade (2025)</b> — Upgrade &amp; operations.</div>
-<div><b>Royal Commission Jubail &amp; Yanbu (2025)</b> — Hospital deployment.</div>
-<div><b>Regina Maria Romania / QAFH Qassim / AL SALAM Kuwait / Baheya Egypt / AUBMC Lebanon / MOH MMCH</b> — Migrations, deployments, EI upgrades.</div>
-<div><b>Database Reliability &amp; DR</b> — Oracle 19c RMAN backups, Data Guard DR, FRA/tablespace management, 11g→19c CDB/PDB upgrades.</div>
-<div><b>Internal Automation Suite</b> — Python (PyQt5) &amp; PowerShell (WinForms) tools: HL7 file search, CSV migration dedup, Oracle Study/Patient Explorer, LinkedIn post automation.</div>
-</div></div></div>
-
+<div id="palette"><div class="pal"><input id="palIn" placeholder="Type a command or section…" aria-label="Command"/><ul id="palList"></ul></div></div>
+<button id="top" aria-label="Back to top">↑</button>
 <div id="toast"></div>
-<button id="toTop" aria-label="Back to top">↑</button>
 
 <script>
 (function(){
 var $=function(s,c){return (c||document).querySelector(s)};
 var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
-// Year
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var toastT;function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('show')},2000)}
+function copy(v){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(function(){toast('Copied '+v)},function(){toast(v)})}else toast(v)}
+
 $('#year').textContent=new Date().getFullYear();
-// Photo fallback chain: assets/moaz-profile.png -> photo.jpg -> MM
-var img=$('#profileImg');
-img.addEventListener('error',function h(){
-  var cur=img.getAttribute('src');
-  if(cur.indexOf('assets/')===0){img.src='photo.jpg';}
-  else{img.removeEventListener('error',h);var d=document.createElement('div');d.className='photo-fallback';d.textContent='MM';img.replaceWith(d);}
-});
-// Mobile nav
-var burger=$('#burger'),nav=$('#mainNav');
-burger.addEventListener('click',function(){nav.classList.toggle('mobile-open')});
-$$('#mainNav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('mobile-open')})});
-// Smooth scroll buttons
-$$('[data-scroll]').forEach(function(b){b.addEventListener('click',function(){var t=$(b.getAttribute('data-scroll'));if(t)t.scrollIntoView({behavior:'smooth'})})});
-// Active nav
-var secs=['home','about','exp','skills','projects','certs','contact'].map(function(id){return document.getElementById(id)}).filter(Boolean);
-var links=$$('#mainNav a');
-if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
-  secs.forEach(function(s){io.observe(s)});
-}
-// Skill search + show all
-var search=$('#skillSearch'),pills=$('#skillPills'),more=$('#moreSkills');
-function filterSkills(){var q=search.value.trim().toLowerCase();$$('.pill',pills).forEach(function(p){var t=p.textContent.toLowerCase();var show=!q||t.indexOf(q)>-1;if(show&&p.classList.contains('hidden-extra')&&!pills.classList.contains('expanded')){p.style.display='';p.dataset.pending='1';}else{p.style.display=show?'':'none';p.dataset.pending='';}})}
-search.addEventListener('input',filterSkills);
-more.addEventListener('click',function(){pills.classList.toggle('expanded');var ex=pills.classList.contains('expanded');more.textContent=ex?'− Show less':'+ Show all skills';if(!ex)filterSkills();});
-$$('.pill',pills).forEach(function(p){p.addEventListener('click',function(){toast(p.textContent.trim())})});
-// Modals
-$$('[data-modal]').forEach(function(b){b.addEventListener('click',function(){openModal(b.getAttribute('data-modal'))})});
-function openModal(id){var m=document.getElementById(id);if(m)m.classList.add('open')}
-$$('.modal-ov').forEach(function(m){m.addEventListener('click',function(e){if(e.target===m||e.target.hasAttribute('data-close'))m.classList.remove('open')})});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')$$('.modal-ov.open').forEach(function(m){m.classList.remove('open')})});
-// Copy buttons
-$$('[data-copy]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var v=b.getAttribute('data-copy');if(navigator.clipboard)navigator.clipboard.writeText(v).then(function(){toast('Copied: '+v)},function(){toast(v)});else toast(v);})});
-// CV
-$('#cvBtn').addEventListener('click',function(){
-  var candidates=['Moaz-Mohamed-CV.pdf','CV.pdf','cv.pdf','assets/Moaz-Mohamed-CV.pdf'];
-  (function tryNext(i){
-    if(i>=candidates.length){toast('CV file not found — opening print view');setTimeout(function(){window.print()},400);return;}
-    fetch(candidates[i],{method:'HEAD'}).then(function(r){if(r.ok){var a=document.createElement('a');a.href=candidates[i];a.download='Moaz-Mohamed-CV.pdf';document.body.appendChild(a);a.click();a.remove();toast('Downloading CV…');}else tryNext(i+1);}).catch(function(){tryNext(i+1)});
-  })(0);
-});
-// Contact form -> mailto
-$('#contactForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  var n=$('#cfName').value.trim(),em=$('#cfEmail').value.trim(),m=$('#cfMsg').value.trim();
-  if(!n||!em||!m){toast('Please fill all fields');return;}
-  var subject=encodeURIComponent('Portfolio contact from '+n);
-  var body=encodeURIComponent(m+'\n\n— '+n+' ('+em+')');
-  window.location.href='mailto:moazzmohamedd@gmail.com?subject='+subject+'&body='+body;
-  toast('Opening your email app…');
-});
-// Toast
-var toastT;function toast(msg){var t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('show')},2200);}
-// To top + reveal
-var top=$('#toTop');window.addEventListener('scroll',function(){top.classList.toggle('show',window.scrollY>600)},{passive:true});
-top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
-if('IntersectionObserver' in window){var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}})},{threshold:.08});$$('.reveal').forEach(function(el){rio.observe(el)});}else{$$('.reveal').forEach(function(el){el.classList.add('in')});}
+
+/* THEME */
+var root=document.documentElement;
+try{var saved=localStorage.getItem('mm-theme');if(saved)root.setAttribute('data-theme',saved);else if(window.matchMedia('(prefers-color-scheme: dark)').matches)root.setAttribute('data-theme','dark')}catch(e){}
+function syncTheme(){var d=root.getAttribute('data-theme')==='dark';$('#themeBtn').textContent=d?'☀️':'🌙';var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#14120f':'#f3eee5'}
+function toggleTheme(){var n=root.getAttribute('data-theme')==='dark'?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('mm-theme',n)}catch(e){}syncTheme();return n}
+$('#themeBtn').addEventListener('click',toggleTheme);syncTheme();
+
+/* CLOCK */
+function tick(){try{var t=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Riyadh'});$('#clock').textContent='it\u2019s '+t+' in Riyadh'}catch(e){}}
+tick();setInterval(tick,30000);
+
+/* TYPED */
+var phrases=['debugging an HL7 ACK mismatch','migrating a PACS archive','tuning an Oracle 19c database','mentoring my team','building a tool to save an hour a day'];
+(function(){var el=$('#typed'),i=0,j=0,del=false;
+ if(reduce){el.textContent=phrases[0];return}
+ function step(){var p=phrases[i];el.textContent=p.slice(0,j);
+  if(!del&&j===p.length){del=true;return setTimeout(step,1600)}
+  if(del&&j===0){del=false;i=(i+1)%phrases.length}
+  j+=del?-1:1;setTimeout(step,del?26:52)}
+ step()})();
+
+/* MARQUEE */
+(function(){var items=['PACS','RIS','VNA','DICOM','HL7','Oracle 19c','Rhapsody','Mirth Connect','Keycloak','HAProxy','VMware','Kubernetes','NetApp','Python','PowerShell'];
+ var h=items.concat(items).map(function(t){return '<span>'+t+'</span>'}).join('');$('#track').innerHTML=h})();
+
+/* COUNTERS + REVEAL */
+function countUp(el){var end=+el.dataset.n,s=el.dataset.s||'',st=performance.now(),d=1400;
+ function f(n){var p=Math.min(1,(n-st)/d),e=1-Math.pow(1-p,3);el.textContent=Math.round(end*e)+(p===1?s:'');if(p<1)requestAnimationFrame(f)}
+ reduce?(el.textContent=end+s):requestAnimationFrame(f)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');$$('[data-n]',e.target).forEach(countUp);io.unobserve(e.target)}})},{threshold:.12});
+function observeReveals(){$$('.reveal:not(.in)').forEach(function(el){io.observe(el)})}
+observeReveals();
+
+/* NAV active + progress + top */
+var secIds=['about','lab','experience','projects','skills','desk','contact'];
+var linkEls=$$('#links a');
+var secEls=secIds.map(function(i){return document.getElementById(i)});
+function onScroll(){var h=document.documentElement,st=window.scrollY;
+ $('#progress').style.width=(st/(h.scrollHeight-h.clientHeight)*100)+'%';
+ $('#top').classList.toggle('show',st>700);
+ var cur=-1;secEls.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<window.innerHeight*.4)cur=i});
+ linkEls.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+ var tl=$('#tl');if(tl){var r=tl.getBoundingClientRect(),p=(window.innerHeight*.55-r.top)/r.height;$('#tlFill').style.height=Math.max(0,Math.min(1,p))*(r.height-16)+'px'}}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+$('#top').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+/* PORTRAIT TILT */
+(function(){var p=$('#portrait'),w=$('#pw');if(!p||reduce)return;
+ w.addEventListener('mousemove',function(e){var r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;p.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg)'});
+ w.addEventListener('mouseleave',function(){p.style.transform=''})})();
+
+/* CURSOR */
+(function(){var c=$('#cursor');if(!window.matchMedia('(hover:hover) and (pointer:fine)').matches||reduce){c.style.display='none';return}
+ var x=0,y=0,cx=0,cy=0;
+ window.addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;c.style.opacity=1});
+ (function loop(){cx+=(x-cx)*.2;cy+=(y-cy)*.2;c.style.transform='translate('+(cx-17)+'px,'+(cy-17)+'px)';requestAnimationFrame(loop)})();
+ document.addEventListener('mouseover',function(e){c.classList.toggle('big',!!e.target.closest('a,button,.node,.f,.proj,.opt,.chip,select,input,textarea))})})();
+
+/* IMAGING LAB */
+var nodes=[
+ {id:'mod',ic:'🩻',n:'Modality',s:'CT · MR · X-ray',t:'Where the image is born. I check AE titles, ports and worklists so the scanner knows who to send to and which patient it is scanning.',d:'The scanner cannot reach the archive. I would verify the AE title, IP and port, confirm the DICOM echo (C-ECHO) works, and check the worklist (MWL) is reaching the device.'},
+ {id:'his',ic:'🏥',n:'HIS / RIS',s:'orders & reports',t:'Orders and patient demographics start here, reports return here. I look after HL7 ADT, ORM and ORU flows between systems.',d:'Orders or reports stopped flowing. I would look at the HL7 interface: is the MLLP connection up, is the receiver sending an ACK, and does the message pass validation?'},
+ {id:'pacs',ic:'🗂️',n:'PACS',s:'short-term archive',t:'The working archive radiologists use daily. Database health, services, routing rules and upgrades all live here.',d:'PACS is not accepting or serving studies. I would check services, the Oracle database (tablespaces, listener), and disk space before touching anything else.'},
+ {id:'vna',ic:'💾',n:'VNA / Storage',s:'long-term archive',t:'The long-term home of the images: NetApp, NFS/SMB, migrations and archive growth, without losing access.',d:'Old studies are slow or missing. I would check the NFS/SMB mounts, storage capacity, and the retrieval path between PACS and the archive.'},
+ {id:'view',ic:'🖥️',n:'Viewer',s:'radiologist',t:'What the clinician actually sees. WADO, SSO and viewer access are where small problems feel big.',d:'The viewer will not open images. I would check SSO/Keycloak sessions, the load balancer (HAProxy/F5), and WADO authentication.'}
+];
+var broken=null,sel=0,running=false;
+function renderFlow(){var h='';nodes.forEach(function(n,i){h+='<button class="node'+(i===sel?' sel':'')+'" data-i="'+i+'"><span class="ic">'+n.ic+'</span><b>'+n.n+'</b><small>'+n.s+'</small></button>';if(i<nodes.length-1)h+='<div class="link"><i></i></div>'});$('#flow').innerHTML=h;
+ $$('.node').forEach(function(b){b.addEventListener('click',function(){sel=+b.dataset.i;$$('.node').forEach(function(x,k){x.classList.toggle('sel',k===sel)});showNode()})})}
+function showNode(){var n=nodes[sel];$('#nodePanel').innerHTML='<span class="tag">what I handle here</span><h4>'+n.n+'</h4><p>'+n.t+'</p>'}
+var sel2=$('#breakSel');sel2.innerHTML='<option value="">Break a stage…</option>'+nodes.map(function(n,i){return '<option value="'+i+'">Break: '+n.n+'</option>'}).join('');
+sel2.addEventListener('change',function(){broken=sel2.value===''?null:+sel2.value;resetFlowVisual();$('#flowLog').textContent=broken===null?'All stages healthy.':nodes[broken].n+' is now broken. Send a study to see what happens.'});
+function resetFlowVisual(){$$('.node').forEach(function(n){n.classList.remove('lit','down')});$$('.link').forEach(function(l){l.classList.remove('lit')});
+ $('#diagPanel').innerHTML='<span class="tag">diagnosis</span><h4>All clear</h4><p>Nothing is broken right now. Use the dropdown to break a stage, then send a study.</p>'}
+function sleep(ms){return new Promise(function(r){setTimeout(r,reduce?10:ms)})}
+$('#sendBtn').addEventListener('click',async function(){
+ if(running)return;running=true;resetFlowVisual();var ns=$$('.node'),ls=$$('.link');$('#flowLog').textContent='> study sent from the modality…';
+ for(var i=0;i<ns.length;i++){
+  if(i>0){ls[i-1].classList.add('lit');await sleep(560)}
+  if(broken===i){ns[i].classList.add('down');ls[i-1]&&ls[i-1].classList.remove('lit');$('#flowLog').textContent='✖ stopped at '+nodes[i].n;
+   $('#diagPanel').innerHTML='<span class="tag">diagnosis</span><h4>Stuck at '+nodes[i].n+'</h4><p>'+nodes[i].d+'</p>';running=false;return}
+  ns[i].classList.add('lit');$('#flowLog').textContent='✔ '+nodes[i].n+' received it';await sleep(260)}
+ $('#flowLog').textContent='✔ Delivered. The radiologist has the image.';
+ $('#diagPanel').innerHTML='<span class="tag">result</span><h4>Delivered</h4><p>Every stage did its job. That is what a quiet night looks like.</p>';running=false});
+$('#resetBtn').addEventListener('click',function(){broken=null;sel2.value='';resetFlowVisual();$('#flowLog').textContent='Reset. Ready.'});
+renderFlow();showNode();
+
+/* HL7 */
+var msg=[
+ ['MSH',['^~\\&','RIS','HOSP_A','PACS','IMG','20261028103015','','ORU^R01','MSG00042','P','2.3']],
+ ['PID',['1','','MRN123456','','DOE^JANE','','19800101','F']],
+ ['OBR',['1','ORD778','ACC9912','CT-CHEST^CT Chest']],
+ ['OBX',['1','TX','REPORT','','No acute findings.','','','','','','F']]
+];
+var fdesc={
+ 'MSH.2':['Encoding characters','Tells the receiver how to split the message: components (^), repetitions (~), escape (\\) and sub-components (&).'],
+ 'MSH.3':['Sending application','The system that created the message, here the RIS.'],
+ 'MSH.4':['Sending facility','Which hospital or site it came from.'],
+ 'MSH.5':['Receiving application','Who should get it. Mismatches here are a classic reason a message is rejected.'],
+ 'MSH.6':['Receiving facility','The destination site.'],
+ 'MSH.7':['Timestamp','When the message was created: 2026-10-28 10:30:15.'],
+ 'MSH.9':['Message type','ORU^R01 means an unsolicited observation result: in imaging, a report.'],
+ 'MSH.10':['Message control ID','A unique ID. The ACK must quote it back so the sender knows which message was accepted.'],
+ 'MSH.11':['Processing ID','P = production. T would mean test. Mixing these up causes odd problems.'],
+ 'MSH.12':['HL7 version','The standard version the sender is using: 2.3.'],
+ 'PID.1':['Set ID','Just the sequence number of this PID segment.'],
+ 'PID.3':['Patient identifier','The MRN. If it does not match across systems, the report attaches to the wrong patient, or none.'],
+ 'PID.5':['Patient name','Family^Given. Fictional data here.'],
+ 'PID.7':['Date of birth','1980-01-01.'],
+ 'PID.8':['Sex','F = female.'],
+ 'OBR.1':['Set ID','Sequence number of this order segment.'],
+ 'OBR.2':['Placer order number','The order ID from the ordering system.'],
+ 'OBR.3':['Filler order number / accession','The accession number: the key that links an order, its images and its report.'],
+ 'OBR.4':['Universal service ID','What was ordered: a CT chest.'],
+ 'OBX.1':['Set ID','Sequence number of this result segment.'],
+ 'OBX.2':['Value type','TX = text.'],
+ 'OBX.3':['Observation ID','What this result is: the report itself.'],
+ 'OBX.5':['Observation value','The actual report text radiologists wrote.'],
+ 'OBX.11':['Result status','F = final. P would be preliminary.']
+};
+(function(){var h='';msg.forEach(function(s){h+='<div class="seg"><span class="s">'+s[0]+'</span>';
+  s[1].forEach(function(v,i){var idx=s[0]==='MSH'?i+2:i+1;var key=s[0]+'.'+idx;var k2=s[0]==='MSH'?key:key;
+   h+='<span class="sep">|</span><span class="f'+(v===''?' empty':'')+'" data-k="'+k2+'" data-v="'+esc(v)+'">'+(v===''?'&nbsp;':esc(v))+'</span>'});
+  h+='</div>'});$('#hl7').innerHTML=h;
+ $$('#hl7 .f').forEach(function(f){f.addEventListener('click',function(){$$('#hl7 .f.sel').forEach(function(x){x.classList.remove('sel')});f.classList.add('sel');
+   var k=f.dataset.k,d=fdesc[k];$('#fieldPanel').innerHTML='<span class="tag">'+k+'</span><h4>'+(d?d[0]:'Optional / unused field')+'</h4><p>'+(d?d[1]:'This field is empty in this message. Many fields are optional.')+'</p>'+(f.dataset.v?'<p class="mono" style="margin-top:10px;color:var(--ink)">'+esc(f.dataset.v)+'</p>':'')})})})();
+var acks={
+ AA:['AA · Application Accept','The receiver got it and processed it. The sender can move on. This is the happy path.'],
+ AE:['AE · Application Error','The receiver understood the message but could not process it, for example a validation failure. Needs a human to look.'],
+ AR:['AR · Application Reject','The receiver refused it outright: wrong version, wrong message type or wrong processing ID. Time to check the interface settings.'],
+ NONE:['No ACK at all','The sender keeps retrying and the queue grows. Often an ACK-mode mismatch or a dropped MLLP connection, which I have fixed more than once.']};
+(function(){var r=$('#ackRow');Object.keys(acks).forEach(function(k,i){var b=document.createElement('button');b.className='chip'+(i===0?' on':'');b.textContent=k==='NONE'?'No ACK':k;
+  b.addEventListener('click',function(){$$('.chip',r).forEach(function(x){x.classList.remove('on')});b.classList.add('on');show(k)});r.appendChild(b)});
+ function show(k){var a=acks[k];$('#ackText').innerHTML='<b>'+a[0]+'</b><br/>'+a[1]}show('AA')})();
+
+/* EXPERIENCE */
+var jobs=[
+ {r:'Team Leader · Implementation & Support Engineer',c:'AGFA HealthCare',w:'Jul 2024 – Now',p:'Riyadh, Saudi Arabia',open:true,l:['Leading Enterprise Imaging delivery across a multi-country Middle East & EMEA portfolio.','National PACS/VNA rollouts, HL7/DICOM interfacing, Keycloak/HAProxy clustering.','Oracle 19c operations: RMAN, Data Guard DR, upgrades.','Complex escalations, customer communication and mentoring the regional team.']},
+ {r:'L3 Technical Support Team Leader',c:'Millensys',w:'2021 – 2024',p:'Middle East',l:['Led an L3 escalation team across PACS/RIS/VNA deployments.','Resolved complex Oracle, VMware/Proxmox and HL7 integration issues (Rhapsody, Mirth Connect) under SLA.','Go-lives and implementation support for hospital and government clients.']},
+ {r:'Senior Application Support Engineer',c:'Millensys',w:'Earlier',p:'Middle East',l:['L2/L3 support and go-live troubleshooting for PACS, RIS, VNA and HL7/DICOM integrations.','Hospital sites in Saudi Arabia, Lebanon and Egypt.']},
+ {r:'System Administrator',c:'Da3m for IT Solutions',w:'2020 – 2021',p:'',l:['Keeping servers, users and systems running.']},
+ {r:'Application Support Engineer',c:'Sana Technology',w:'2018 – 2020',p:'',l:['Application support for customers and their day-to-day workflows.']},
+ {r:'Technical Support Engineer',c:'Spectrum Diamond Trade',w:'2015 – 2018',p:'KSA',l:['Technical support in Saudi Arabia: where the move to the Gulf began.']},
+ {r:'SNG Engineer',c:'IHA-UNI & CNC Broadcasting',w:'2013 – 2015',p:'',l:['Satellite news gathering: live broadcast engineering, where "it has to work right now" was already the rule.']}
+];
+(function(){var tl=$('#tl');jobs.forEach(function(j,i){var d=document.createElement('div');d.className='job reveal'+(j.open?' open':'');
+  d.innerHTML='<button class="job-head" aria-expanded="'+(!!j.open)+'"><div><h3>'+esc(j.r)+'</h3><p>'+esc(j.c)+(j.p?' · '+esc(j.p):'')+'</p></div><div class="when">'+esc(j.w)+'<span class="plus">+</span></div></button><div class="job-body"><div><ul>'+j.l.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div></div>';
+  d.querySelector('.job-head').addEventListener('click',function(){var o=d.classList.toggle('open');this.setAttribute('aria-expanded',o)});tl.appendChild(d)});observeReveals()})();
+
+/* PROJECTS */
+var projs=[
+ {t:'NPAG · Saudi MOH',e:'🌴',y:'National',cat:'National',d:'National multi-site Agfa EI 8.x rollout across MOH nodes.',tags:['PACS','VNA','Keycloak','HAProxy'],what:'A national, multi-site Enterprise Imaging deployment where every node has to behave the same.',did:['Keycloak / RH-SSO clustering and HAProxy','firewalld and NFS configuration','WADO session authentication','Multi-site operational readiness']},
+ {t:'STC VRO National PACS',e:'🏙️',y:'2025–26',cat:'National',d:'35+ hospitals on one national PACS programme with DICOM Store/MWL and HIS integration.',tags:['DICOM','MWL','F5','Rhapsody'],what:'A large rollout covering more than 35 hospitals, connecting modalities, worklists and hospital systems.',did:['DICOM Store and Modality Worklist','F5 load balancing','Rhapsody integration with CareWare/HIS']},
+ {t:'Aramco / JHAH',e:'🔗',y:'HIS integration',cat:'Integration',d:'AGFA Enterprise Imaging integrated with hospital HIS over HL7 ADT/ORM/ORU.',tags:['HL7','Rhapsody','MLLP','Security'],what:'Getting orders, patient data and imaging reports flowing reliably between the hospital HIS and Enterprise Imaging, across a secured environment.',did:['Resolved ACK-mode mismatches and MLLP connectivity','Message validation in Rhapsody','Proxy and security coordination','Also: 2025 STC upgrade for Johns Hopkins Aramco Healthcare']},
+ {t:'Database Reliability & DR',e:'🛟',y:'Ongoing',cat:'Database',d:'RMAN backups, Data Guard DR, FRA and tablespace management, 11g to 19c upgrades.',tags:['Oracle 19c','Data Guard','RMAN'],what:'Making sure the databases behind imaging platforms can be backed up, recovered and upgraded without drama.',did:['RMAN backup troubleshooting','Data Guard disaster recovery','FRA and tablespace management','11g → 19c CDB/PDB upgrades']},
+ {t:'Live Storage Migration',e:'📦',y:'Archive',cat:'Infrastructure',d:'Storage migration and archive expansion while imaging stays available.',tags:['NetApp','NFS','SMB','Migration'],what:'Moving and growing an archive while clinicians keep working.',did:['NetApp storage, NFS/SMB','Archive expansion','Continuity of access during migration']},
+ {t:'Baheya',e:'💗',y:'Usability',cat:'Clinical',d:'Improved tablet questionnaire usability with radiology users.',tags:['UX','Clinical','Support'],what:'Small workflow friction adds up across a clinical day. I worked with the radiology users to smooth it out.',did:['Tablet questionnaire usability','Reduced daily friction','Direct work with end users']},
+ {t:'Internal Automation Suite',e:'🛠️',y:'Tooling',cat:'Tooling',d:'Desktop tools that remove repetitive troubleshooting work.',tags:['Python','PowerShell','PyQt5'],what:'The tools I wish existed, so I built them: GUIs that turn an hour of manual digging into a minute.',did:['HL7 file search','CSV migration cleanup and dedup','Oracle Study / Patient Explorer','PyQt5 and WinForms interfaces']},
+ {t:'Regional Deployments',e:'🌍',y:'2025 and earlier',cat:'National',d:'Hospital deployments, migrations and upgrades across the region and Europe.',tags:['Migration','Upgrade','Go-live'],what:'A steady stream of go-lives, migrations and upgrades for hospitals and health authorities.',did:['Royal Commission Jubail & Yanbu (2025)','Regina Maria (Romania), QAFH Qassim, Al Salam (Kuwait)','Baheya (Egypt), AUBMC (Lebanon), MOH MMCH']}
+];
+var cats=['All'].concat(projs.map(function(p){return p.cat}).filter(function(v,i,a){return a.indexOf(v)===i}));
+(function(){var f=$('#filters');cats.forEach(function(c,i){var b=document.createElement('button');b.className='chip'+(i===0?' on':'');b.textContent=c;
+  b.addEventListener('click',function(){$$('.chip',f).forEach(function(x){x.classList.remove('on')});b.classList.add('on');$$('.proj').forEach(function(p){p.classList.toggle('hide',c!=='All'&&p.dataset.cat!==c)})});f.appendChild(b)});
+ var g=$('#projGrid');projs.forEach(function(p,i){var b=document.createElement('button');b.className='proj reveal';b.dataset.cat=p.cat;
+  b.innerHTML='<div class="top"><span class="em">'+p.e+'</span><span class="yr">'+esc(p.y)+'</span></div><h3>'+esc(p.t)+'</h3><p>'+esc(p.d)+'</p><div class="tags">'+p.tags.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div><span class="more">Read the story →</span>';
+  b.addEventListener('click',function(){openProj(i)});g.appendChild(b)});observeReveals()})();
+function openProj(i){var p=projs[i];$('#dlgBody').innerHTML='<span style="font-size:34px">'+p.e+'</span><h3>'+esc(p.t)+'</h3><h5>The job</h5><p>'+esc(p.what)+'</p><h5>What I handled</h5><ul>'+p.did.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><h5>Stack</h5><div class="tags">'+p.tags.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div>';
+ var d=$('#dlg');if(d.showModal)d.showModal();else d.setAttribute('open','')}
+$('#dlgClose').addEventListener('click',function(){$('#dlg').close()});
+$('#dlg').addEventListener('click',function(e){if(e.target===this)this.close()});
+
+/* SKILLS */
+var skillData={
+ 'Imaging & Health IT':{note:'The core of my work: platforms clinicians depend on daily.',items:['PACS','RIS','VNA','DICOM','HL7 ADT / ORM / ORU / ACK','AGFA Enterprise Imaging','Millensys','WADO / REST','OHIF']},
+ 'Integration':{note:'Getting systems to talk to each other without losing a message.',items:['Rhapsody','Mirth Connect','HL7 / MLLP','ETL / DWH','Looker Analytics']},
+ 'Database':{note:'Backups, DR and performance for the data behind the images.',items:['Oracle 19c','RMAN','Data Guard','CDB / PDB','MySQL','MS SQL','SQL optimization']},
+ 'Infrastructure':{note:'Servers, storage and networks that stay up.',items:['Linux (RHEL / CentOS / Ubuntu)','Windows Server 2012–2022','VMware / ESXi','Hyper-V','Proxmox','Docker / Podman','Kubernetes / Helm','NetApp','NFS / SMB','HAProxy','F5 BIG-IP','Keycloak / RH-SSO','JBoss / WildFly']},
+ 'Networking & Security':{note:'The wiring and the walls.',items:['TCP / IP','DNS / DHCP','VLAN','Palo Alto firewalls','VPN','CCNA / CCNP']},
+ 'Automation':{note:'If I do it twice, I script it.',items:['Python','PyQt5 / tkinter','PowerShell','Bash','JavaScript','Prometheus','Grafana']}
+};
+var curTab=Object.keys(skillData)[0];
+function renderSkills(){var q=$('#skillSearch').value.trim().toLowerCase(),chips=$('#skillChips'),info=$('#skillInfo'),h='';
+ if(q){Object.keys(skillData).forEach(function(k){skillData[k].items.forEach(function(it){if(it.toLowerCase().indexOf(q)>-1)h+='<span>'+esc(it)+'</span>'})});
+  info.innerHTML='<h3 class="serif" style="font-size:24px">Search results</h3><p style="color:var(--mute);margin-top:8px">Across every category.</p>';
+  chips.innerHTML=h||'<p style="color:var(--mute)">Nothing yet. Try another word.</p>';return}
+ var d=skillData[curTab];info.innerHTML='<h3 class="serif" style="font-size:26px">'+esc(curTab)+'</h3><p style="color:var(--mute);margin-top:8px;font-size:15.5px">'+esc(d.note)+'</p>';
+ chips.innerHTML=d.items.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')}
+(function(){var t=$('#skillTabs');Object.keys(skillData).forEach(function(k,i){var b=document.createElement('button');b.className='chip'+(i===0?' on':'');b.textContent=k;
+  b.addEventListener('click',function(){curTab=k;$('#skillSearch').value='';$$('.chip',t).forEach(function(x){x.classList.remove('on')});b.classList.add('on');renderSkills()});t.appendChild(b)});
+ $('#skillSearch').addEventListener('input',renderSkills);renderSkills()})();
+
+/* INCIDENT DESK */
+var inc=[
+ {q:'Reports from the RIS never show up in the viewer. The interface says "sent" but keeps retrying the same messages.',o:[['Restart the whole PACS server',0,'A restart might hide the symptom for a minute, but you lose evidence and disrupt every user. Not a first move.'],['Check what the receiver sends back: is an ACK coming, and does the ACK mode match?',1,'Retries usually mean the sender is not getting the ACK it expects. Checking the ACK, the MLLP connection and the validation errors finds the cause quickly.'],['Reinstall the viewer',0,'The viewer is not the problem. The messages never arrive in a state the system accepts.']]},
+ {q:'An alert fires at 95% on an Oracle tablespace in the imaging database.',o:[['Delete old files to free space',0,'Never delete database files by hand. You can corrupt the database.'],['Check usage and growth first, then extend the tablespace and find out why it grew',1,'Right. Fix the immediate risk safely, then find the cause so it does not come back next month.'],['Leave it until morning',0,'At 95% a busy imaging system can run out within hours. Not worth the gamble.']]},
+ {q:'After a storage migration, radiologists say old studies open very slowly.',o:[['Tell them to be patient',0,'They are reading real patients. Slowness is a symptom to chase, not to wait out.'],['Rebuild the PACS',0,'A massive step for a problem that is probably in one layer.'],['Trace the retrieval path: mounts, NFS/SMB performance, archive access',1,'Exactly. Follow the study from viewer to archive and check each hop, starting with the new storage mounts.']]}
+];
+var di=0,ds=0,answered=false;
+function renderInc(){var x=inc[di];answered=false;$('#deskStep').textContent='Incident '+(di+1)+' of '+inc.length;$('#deskScore').textContent='Score '+ds;$('#deskQ').textContent=x.q;$('#deskFb').textContent='';$('#deskNext').style.display='none';
+ var o=$('#deskOpts');o.innerHTML='';x.o.forEach(function(op,i){var b=document.createElement('button');b.className='opt';b.textContent=op[0];
+  b.addEventListener('click',function(){if(answered)return;answered=true;var good=op[1]===1;if(good)ds++;b.classList.add(good?'good':'bad');
+   $$('.opt',o).forEach(function(e,k){e.disabled=true;if(x.o[k][1]===1)e.classList.add('good')});
+   $('#deskFb').innerHTML=(good?'✔ ':'✖ ')+esc(op[2]);$('#deskScore').textContent='Score '+ds;
+   var n=$('#deskNext');n.style.display='inline-flex';n.textContent=di===inc.length-1?'See result':'Next incident →'});o.appendChild(b)})}
+$('#deskNext').addEventListener('click',function(){if(di===inc.length-1){var m=ds===3?'Perfect. You would sleep well on my team.':ds===2?'Solid instincts.':'Good effort. Every incident is a lesson.';
+  $('#deskQ').textContent='You scored '+ds+' / '+inc.length;$('#deskOpts').innerHTML='';$('#deskFb').textContent=m;$('#deskNext').textContent='Play again';$('#deskNext').onclick=function(){di=0;ds=0;$('#deskNext').onclick=null;renderInc()};return}
+ di++;renderInc()});
+renderInc();
+
+/* TERMINAL */
+var out=$('#termOut'),inp=$('#termIn'),hist=[],hp=0;
+function pr(t,c){var d=document.createElement('div');if(c)d.className=c;d.textContent=t;out.appendChild(d);out.scrollTop=out.scrollHeight}
+var cmds={
+ help:function(){pr('Commands:','c');['whoami','skills','projects','experience','contact','hl7','theme','sudo','clear'].forEach(function(c){pr('  '+c,'m')})},
+ whoami:function(){pr('Moaz Mohamed — Team Leader, Implementation & Support @ AGFA HealthCare','g');pr('Riyadh, Saudi Arabia · originally Alexandria, Egypt');pr('I keep hospital imaging running.')},
+ skills:function(){Object.keys(skillData).forEach(function(k){pr(k+':','c');pr('  '+skillData[k].items.join(', '),'m')})},
+ projects:function(){projs.forEach(function(p){pr('• '+p.t+' — '+p.d)})},
+ experience:function(){jobs.forEach(function(j){pr(j.w.padEnd(16)+j.r+' @ '+j.c)})},
+ contact:function(){pr('email    moazzmohamedd@gmail.com','g');pr('linkedin linkedin.com/in/moazzmo');pr('github   github.com/moazzzmo')},
+ hl7:function(){pr('MSH|^~\\&|RIS|HOSP_A|PACS|IMG|20261028103015||ORU^R01|MSG00042|P|2.3','m');pr('Try the HL7 decoder in the Imaging lab above.')},
+ theme:function(){pr('Switched to '+toggleTheme()+' mode.','g')},
+ sudo:function(){pr('Nice try. Permission denied, but I like your style.','c')},
+ clear:function(){out.innerHTML=''}
+};
+pr('Welcome. Type "help" to see what I can do.','g');
+inp.addEventListener('keydown',function(e){
+ if(e.key==='Enter'){var v=inp.value.trim();if(!v)return;hist.push(v);hp=hist.length;pr('$ '+v,'m');var c=v.toLowerCase().split(' ')[0];
+  if(cmds[c])cmds[c]();else pr('command not found: '+v+' (try help)','c');inp.value=''}
+ else if(e.key==='ArrowUp'){if(hp>0){hp--;inp.value=hist[hp]||'';e.preventDefault()}}
+ else if(e.key==='ArrowDown'){if(hp<hist.length-1){hp++;inp.value=hist[hp]}else{hp=hist.length;inp.value=''}}});
+
+/* CONTACT */
+$$('[data-copy]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();copy(b.dataset.copy)})});
+$('#form').addEventListener('submit',function(e){e.preventDefault();var n=$('#fName').value.trim(),em=$('#fEmail').value.trim(),m=$('#fMsg').value.trim();
+ location.href='mailto:moazzmohamedd@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m+'\n\n— '+n+' ('+em+')');toast('Opening your email app…')});
+
+/* COMMAND PALETTE */
+var actions=[
+ ['Go to About','#about'],['Go to Imaging lab','#lab'],['Go to Experience','#experience'],['Go to Projects','#projects'],['Go to Toolbox','#skills'],['Play the Incident desk','#desk'],['Open the Terminal','#terminal'],['Go to Contact','#contact'],
+ ['Toggle dark / light mode',function(){toggleTheme()}],
+ ['Copy email address',function(){copy('moazzmohamedd@gmail.com')}],
+ ['Open LinkedIn',function(){window.open('https://www.linkedin.com/in/moazzmo','_blank','noopener')}],
+ ['Open GitHub',function(){window.open('https://github.com/moazzzmo','_blank','noopener')}]
+];
+var pal=$('#palette'),pin=$('#palIn'),plist=$('#palList'),pidx=0,pcur=actions;
+function drawPal(){plist.innerHTML='';pcur.forEach(function(a,i){var li=document.createElement('li');li.className=i===pidx?'on':'';li.innerHTML='<span>'+esc(a[0])+'</span><small>'+(typeof a[1]==='string'?'jump':'action')+'</small>';
+  li.addEventListener('click',function(){run(a)});li.addEventListener('mousemove',function(){pidx=i;$$('li',plist).forEach(function(x,k){x.classList.toggle('on',k===i)})});plist.appendChild(li)})}
+function run(a){closePal();if(typeof a[1]==='string'){var t=document.querySelector(a[1]);if(t)t.scrollIntoView({behavior:'smooth'})}else a[1]()}
+function openPal(){pal.classList.add('open');pin.value='';pcur=actions;pidx=0;drawPal();setTimeout(function(){pin.focus()},20)}
+function closePal(){pal.classList.remove('open')}
+$('#openPal').addEventListener('click',openPal);
+pal.addEventListener('click',function(e){if(e.target===pal)closePal()});
+pin.addEventListener('input',function(){var q=pin.value.toLowerCase();pcur=actions.filter(function(a){return a[0].toLowerCase().indexOf(q)>-1});pidx=0;drawPal()});
+pin.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){pidx=Math.min(pcur.length-1,pidx+1);drawPal();e.preventDefault()}else if(e.key==='ArrowUp'){pidx=Math.max(0,pidx-1);drawPal();e.preventDefault()}else if(e.key==='Enter'&&pcur[pidx]){run(pcur[pidx])}});
+document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.classList.contains('open')?closePal():openPal()}else if(e.key==='Escape')closePal()});
 })();
 </script>
 </body>
