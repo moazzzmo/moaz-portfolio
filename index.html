@@ -734,7 +734,7 @@ $('#top').addEventListener('click',function(){window.scrollTo({top:0,behavior:'s
  var x=0,y=0,cx=0,cy=0;
  window.addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;c.style.opacity=1});
  (function loop(){cx+=(x-cx)*.2;cy+=(y-cy)*.2;c.style.transform='translate('+(cx-17)+'px,'+(cy-17)+'px)';requestAnimationFrame(loop)})();
- document.addEventListener('mouseover',function(e){c.classList.toggle('big',!!e.target.closest('a,button,.node,.f,.proj,.opt,.chip,select,input,textarea))})})();
+ document.addEventListener('mouseover',function(e){c.classList.toggle('big',!!e.target.closest('a,button,.node,.f,.proj,.opt,.chip,select,input,textarea'))});})();
 
 /* IMAGING LAB */
 var nodes=[
