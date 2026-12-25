@@ -14,6 +14,7 @@
 <meta property="og:image" content="https://moaz-portfolio-5i6.pages.dev/assets/moaz-profile.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="theme-color" content="#f3eee5"/>
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Moaz Mohamed","jobTitle":"Implementation & Deployment Specialist, Enterprise Imaging","worksFor":{"@type":"Organization","name":"AGFA HealthCare"},"address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"url":"https://moaz-portfolio-5i6.pages.dev/","sameAs":["https://www.linkedin.com/in/moazzmo","https://github.com/moazzzmo"],"knowsAbout":["PACS","RIS","VNA","DICOM","HL7","Enterprise Imaging","Oracle DBA","Rhapsody","Mirth Connect"]}
 </script>
@@ -288,8 +289,9 @@ footer .hand{font-size:21px;color:var(--ink)}
 #cursor{position:fixed;left:0;top:0;width:34px;height:34px;border:1.5px solid var(--accent);border-radius:50%;pointer-events:none;z-index:500;transform:translate(-100px,-100px);transition:width .25s var(--ease),height .25s var(--ease),background .25s,margin .25s var(--ease);mix-blend-mode:normal;opacity:0}
 #cursor.big{width:64px;height:64px;margin:-15px 0 0 -15px;background:color-mix(in srgb,var(--accent) 14%,transparent)}
 @media(hover:none){#cursor{display:none}}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.reveal.in{opacity:1;transform:none}
+.reveal{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
 
 @media(max-width:960px){
   .hero,.about,.lab-grid,.skill-body,.c-grid{grid-template-columns:1fr}
@@ -311,7 +313,7 @@ footer .hand{font-size:21px;color:var(--ink)}
   .cmd-btn .kbd{display:none}
   .sticker.a{left:-6px}.sticker.b{right:-6px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
 /* ===== 3D BOOK ===== */
 .bookbtn{border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--surface))}
 .bookbtn:hover{background:var(--accent);color:var(--accent-ink)}
@@ -486,10 +488,10 @@ footer .hand{font-size:21px;color:var(--ink)}
     </div>
   </div>
   <div class="stats reveal">
-    <div class="stat"><div class="n" data-n="13" data-s="+">0</div><p>years in healthcare IT</p></div>
-    <div class="stat"><div class="n" data-n="35" data-s="+">0</div><p>hospitals in one national PACS programme</p></div>
-    <div class="stat"><div class="n" data-n="500" data-s="+">0</div><p>hospital &amp; enterprise sites supported</p></div>
-    <div class="stat"><div class="n" data-n="6">0</div><p>roles, from broadcast engineering to team lead</p></div>
+    <div class="stat"><div class="n" data-n="13" data-s="+">13+</div><p>years in healthcare IT</p></div>
+    <div class="stat"><div class="n" data-n="35" data-s="+">35+</div><p>hospitals in one national PACS programme</p></div>
+    <div class="stat"><div class="n" data-n="500" data-s="+">500+</div><p>hospital &amp; enterprise sites supported</p></div>
+    <div class="stat"><div class="n" data-n="6">6</div><p>roles, from broadcast engineering to team lead</p></div>
   </div>
 </section>
 
@@ -707,8 +709,8 @@ var phrases=['debugging an HL7 ACK mismatch','migrating a PACS archive','tuning 
 function countUp(el){var end=+el.dataset.n,s=el.dataset.s||'',st=performance.now(),d=1400;
  function f(n){var p=Math.min(1,(n-st)/d),e=1-Math.pow(1-p,3);el.textContent=Math.round(end*e)+(p===1?s:'');if(p<1)requestAnimationFrame(f)}
  reduce?(el.textContent=end+s):requestAnimationFrame(f)}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');$$('[data-n]',e.target).forEach(countUp);io.unobserve(e.target)}})},{threshold:.12});
-function observeReveals(){$$('.reveal:not(.in)').forEach(function(el){io.observe(el)})}
+var io=typeof IntersectionObserver==='function'?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');$$('[data-n]',e.target).forEach(countUp);io.unobserve(e.target)}})},{threshold:.12}):null;
+function observeReveals(){var els=$$('.reveal:not(.in)');if(!io){els.forEach(function(el){el.classList.add('in');$$('[data-n]',el).forEach(function(n){n.textContent=n.dataset.n+(n.dataset.s||'')})});return}els.forEach(function(el){io.observe(el)})}
 observeReveals();
 
 /* NAV active + progress + top */
